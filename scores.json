@@ -1,6 +1,6 @@
 {
- "gen_utc": "2026-12-10T05:13:57Z",
- "data_asof": "2026-12-09",
+ "gen_utc": "2026-12-11T00:14:50Z",
+ "data_asof": "2026-12-10",
  "protocol": "v2",
  "status": "MATURING",
  "cohort": {
@@ -11,13 +11,13 @@
   "fixed_utc": "2026-11-10T00:15:28Z"
  },
  "counts": {
-  "locked": 641,
-  "agree": 233,
-  "disagree": 408,
+  "locked": 656,
+  "agree": 237,
+  "disagree": 419,
   "late": 0,
-  "days": 40,
-  "closed": 493,
-  "open": 148,
+  "days": 41,
+  "closed": 497,
+  "open": 159,
   "no_data": 0,
   "unresolved": 0
  },
@@ -11160,8 +11160,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-10-22",
-   "elapsed_sessions": 34,
-   "unreal": -0.08396743319179933
+   "elapsed_sessions": 35,
+   "unreal": -0.11352139123610938
   },
   "2026-10-21:RKLB": {
    "id": "2026-10-21:RKLB",
@@ -28026,8 +28026,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-05",
-   "elapsed_sessions": 24,
-   "unreal": -0.04308174259280939
+   "elapsed_sessions": 25,
+   "unreal": -0.07395479564351792
   },
   "2026-11-04:RIOT": {
    "id": "2026-11-04:RIOT",
@@ -41194,8 +41194,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-13",
-   "elapsed_sessions": 18,
-   "unreal": 0.03171215124256754
+   "elapsed_sessions": 19,
+   "unreal": 0.011343192559841508
   },
   "2026-11-12:MDT": {
    "id": "2026-11-12:MDT",
@@ -41648,8 +41648,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-13",
-   "elapsed_sessions": 18,
-   "unreal": 0.07892766212370828
+   "elapsed_sessions": 19,
+   "unreal": 0.05797680262260174
   },
   "2026-11-12:V": {
    "id": "2026-11-12:V",
@@ -42048,8 +42048,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-16",
-   "elapsed_sessions": 17,
-   "unreal": 0.12667509481668793
+   "elapsed_sessions": 18,
+   "unreal": 0.10568900126422243
   },
   "2026-11-13:UAL": {
    "id": "2026-11-13:UAL",
@@ -42070,8 +42070,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-16",
-   "elapsed_sessions": 17,
-   "unreal": -0.018916674356371788
+   "elapsed_sessions": 18,
+   "unreal": -0.05739595829103994
   },
   "2026-11-16:AMZN": {
    "id": "2026-11-16:AMZN",
@@ -42092,8 +42092,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-17",
-   "elapsed_sessions": 16,
-   "unreal": 0.0
+   "elapsed_sessions": 17,
+   "unreal": -0.029741797709182727
   },
   "2026-11-16:DHR": {
    "id": "2026-11-16:DHR",
@@ -42112,10 +42112,170 @@
    "panic_sc": null,
    "panic_sc_filled_after": 0,
    "sig_ok": true,
-   "status": "open",
+   "status": "closed",
+   "exit_why": "頂",
    "entry": "2026-11-17",
-   "elapsed_sessions": 16,
-   "unreal": 0.009453367762265241
+   "exit": "2026-12-10",
+   "hold": 16,
+   "entry_open": 228.49,
+   "exit_open": 228.73,
+   "ret0": 0.0010503741958072244,
+   "ret": -0.0009497264519365833,
+   "closed_utc": "2026-12-11T00:14:49Z",
+   "bars_used": [
+    [
+     "2026-11-13",
+     232.99,
+     233.76,
+     229.92,
+     233.02,
+     3359500
+    ],
+    [
+     "2026-11-16",
+     233.54,
+     233.75,
+     229.67,
+     229.91,
+     3233200
+    ],
+    [
+     "2026-11-17",
+     228.49,
+     231.3,
+     225.07,
+     225.77,
+     3561400
+    ],
+    [
+     "2026-11-18",
+     227.0,
+     230.0,
+     225.44,
+     228.58,
+     2942900
+    ],
+    [
+     "2026-11-19",
+     230.01,
+     230.78,
+     226.27,
+     227.56,
+     4099400
+    ],
+    [
+     "2026-11-20",
+     228.1,
+     228.17,
+     219.92,
+     220.36,
+     3990100
+    ],
+    [
+     "2026-11-23",
+     225.66,
+     227.37,
+     223.3,
+     225.66,
+     3940700
+    ],
+    [
+     "2026-11-24",
+     226.79,
+     232.6,
+     226.79,
+     229.09,
+     3638200
+    ],
+    [
+     "2026-11-25",
+     225.16,
+     230.36,
+     223.25,
+     227.35,
+     2503400
+    ],
+    [
+     "2026-11-27",
+     228.0,
+     229.25,
+     225.62,
+     228.89,
+     1846900
+    ],
+    [
+     "2026-11-30",
+     229.01,
+     230.55,
+     227.13,
+     228.98,
+     3730700
+    ],
+    [
+     "2026-12-01",
+     230.28,
+     232.47,
+     224.56,
+     224.79,
+     2840500
+    ],
+    [
+     "2026-12-02",
+     226.19,
+     231.51,
+     223.15,
+     228.68,
+     2615600
+    ],
+    [
+     "2026-12-03",
+     227.31,
+     228.86,
+     225.86,
+     228.38,
+     1671200
+    ],
+    [
+     "2026-12-04",
+     228.6,
+     232.84,
+     228.26,
+     232.6,
+     2722800
+    ],
+    [
+     "2026-12-07",
+     232.48,
+     235.98,
+     230.79,
+     233.3,
+     2677400
+    ],
+    [
+     "2026-12-08",
+     232.44,
+     236.88,
+     231.66,
+     235.62,
+     2335300
+    ],
+    [
+     "2026-12-09",
+     236.0,
+     236.0,
+     227.96,
+     230.65,
+     2714400
+    ],
+    [
+     "2026-12-10",
+     228.73,
+     229.92,
+     221.845,
+     222.15,
+     3234035
+    ]
+   ]
   },
   "2026-11-16:TMO": {
    "id": "2026-11-16:TMO",
@@ -42136,8 +42296,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-17",
-   "elapsed_sessions": 16,
-   "unreal": 0.009260735351661609
+   "elapsed_sessions": 17,
+   "unreal": -0.023376472804741977
   },
   "2026-11-16:XPEV": {
    "id": "2026-11-16:XPEV",
@@ -42542,8 +42702,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": 0.06873411601903645
+   "elapsed_sessions": 16,
+   "unreal": 0.046003113592917755
   },
   "2026-11-17:BLK": {
    "id": "2026-11-17:BLK",
@@ -42564,8 +42724,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": -0.027472902620124695
+   "elapsed_sessions": 16,
+   "unreal": -0.06882307757958528
   },
   "2026-11-17:CI": {
    "id": "2026-11-17:CI",
@@ -42712,8 +42872,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": -0.026431195922721362
+   "elapsed_sessions": 16,
+   "unreal": -0.049899253289083845
   },
   "2026-11-17:DIS": {
    "id": "2026-11-17:DIS",
@@ -42734,8 +42894,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": 0.12408204608761708
+   "elapsed_sessions": 16,
+   "unreal": 0.11766691989533218
   },
   "2026-11-17:GME": {
    "id": "2026-11-17:GME",
@@ -42756,8 +42916,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": 0.003168316831683171
+   "elapsed_sessions": 16,
+   "unreal": -0.0007920792079207928
   },
   "2026-11-17:HD": {
    "id": "2026-11-17:HD",
@@ -43038,8 +43198,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": -0.027729655011433985
+   "elapsed_sessions": 16,
+   "unreal": -0.06197685487429927
   },
   "2026-11-17:LCID": {
    "id": "2026-11-17:LCID",
@@ -43216,8 +43376,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": 0.03891285770858066
+   "elapsed_sessions": 16,
+   "unreal": -0.007628337397611484
   },
   "2026-11-17:NXPI": {
    "id": "2026-11-17:NXPI",
@@ -43396,8 +43556,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-18",
-   "elapsed_sessions": 15,
-   "unreal": 0.005619412515964317
+   "elapsed_sessions": 16,
+   "unreal": 0.0021966794380587906
   },
   "2026-11-17:SPGI": {
    "id": "2026-11-17:SPGI",
@@ -44126,8 +44286,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-19",
-   "elapsed_sessions": 14,
-   "unreal": 0.027976164395565828
+   "elapsed_sessions": 15,
+   "unreal": 0.0004381544932743342
   },
   "2026-11-18:LMT": {
    "id": "2026-11-18:LMT",
@@ -44586,8 +44746,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-19",
-   "elapsed_sessions": 14,
-   "unreal": 0.4718924030681939
+   "elapsed_sessions": 15,
+   "unreal": 0.4639066932856992
   },
   "2026-11-18:RCL": {
    "id": "2026-11-18:RCL",
@@ -45378,8 +45538,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-20",
-   "elapsed_sessions": 13,
-   "unreal": 0.01955074875207985
+   "elapsed_sessions": 14,
+   "unreal": 0.006596149275017726
   },
   "2026-11-19:JD": {
    "id": "2026-11-19:JD",
@@ -45502,8 +45662,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-20",
-   "elapsed_sessions": 13,
-   "unreal": -0.003980759661635469
+   "elapsed_sessions": 14,
+   "unreal": -0.013310665118593357
   },
   "2026-11-19:MAR": {
    "id": "2026-11-19:MAR",
@@ -45524,8 +45684,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-20",
-   "elapsed_sessions": 13,
-   "unreal": 0.029384778829437908
+   "elapsed_sessions": 14,
+   "unreal": 0.017215568862275488
   },
   "2026-11-19:REGN": {
    "id": "2026-11-19:REGN",
@@ -45546,8 +45706,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-20",
-   "elapsed_sessions": 13,
-   "unreal": 0.12418251763197263
+   "elapsed_sessions": 14,
+   "unreal": 0.10664671938448378
   },
   "2026-11-19:SBUX": {
    "id": "2026-11-19:SBUX",
@@ -45694,8 +45854,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-20",
-   "elapsed_sessions": 13,
-   "unreal": 0.002706503478079325
+   "elapsed_sessions": 14,
+   "unreal": -0.02627463995976187
   },
   "2026-11-20:ABBV": {
    "id": "2026-11-20:ABBV",
@@ -45920,8 +46080,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-23",
-   "elapsed_sessions": 12,
-   "unreal": 0.02129107008089126
+   "elapsed_sessions": 13,
+   "unreal": 0.011724438491873768
   },
   "2026-11-20:LUV": {
    "id": "2026-11-20:LUV",
@@ -46186,8 +46346,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-23",
-   "elapsed_sessions": 12,
-   "unreal": 0.07191509583399358
+   "elapsed_sessions": 13,
+   "unreal": 0.050752415650245686
   },
   "2026-11-20:MDT": {
    "id": "2026-11-20:MDT",
@@ -46208,8 +46368,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-23",
-   "elapsed_sessions": 12,
-   "unreal": -0.07554671968190851
+   "elapsed_sessions": 13,
+   "unreal": -0.10675944333996024
   },
   "2026-11-20:PEP": {
    "id": "2026-11-20:PEP",
@@ -46458,8 +46618,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-23",
-   "elapsed_sessions": 12,
-   "unreal": 0.11934810006387786
+   "elapsed_sessions": 13,
+   "unreal": 0.09761234742675606
   },
   "2026-11-20:T": {
    "id": "2026-11-20:T",
@@ -46480,8 +46640,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-23",
-   "elapsed_sessions": 12,
-   "unreal": 0.012239347234814124
+   "elapsed_sessions": 13,
+   "unreal": 0.01858567543064371
   },
   "2026-11-20:UPS": {
    "id": "2026-11-20:UPS",
@@ -46832,8 +46992,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.06509048453006439
+   "elapsed_sessions": 12,
+   "unreal": 0.020431990659661503
   },
   "2026-11-23:AAOI": {
    "id": "2026-11-23:AAOI",
@@ -46980,8 +47140,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.056705681578375966
+   "elapsed_sessions": 12,
+   "unreal": 0.002816780795732887
   },
   "2026-11-23:AEHR": {
    "id": "2026-11-23:AEHR",
@@ -47322,8 +47482,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": -0.025732986640365718
+   "elapsed_sessions": 12,
+   "unreal": -0.11264532711676978
   },
   "2026-11-23:AMC": {
    "id": "2026-11-23:AMC",
@@ -47344,8 +47504,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.26595744680851063
+   "elapsed_sessions": 12,
+   "unreal": 0.34042553191489366
   },
   "2026-11-23:AMGN": {
    "id": "2026-11-23:AMGN",
@@ -47366,8 +47526,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.06560530679933674
+   "elapsed_sessions": 12,
+   "unreal": 0.042940851299060334
   },
   "2026-11-23:AMKR": {
    "id": "2026-11-23:AMKR",
@@ -47552,8 +47712,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.025219487002926533
+   "elapsed_sessions": 12,
+   "unreal": -0.03391289378550533
   },
   "2026-11-23:ARM": {
    "id": "2026-11-23:ARM",
@@ -47700,8 +47860,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": -0.03594833807048281
+   "elapsed_sessions": 12,
+   "unreal": -0.08177105577073174
   },
   "2026-11-23:BABA": {
    "id": "2026-11-23:BABA",
@@ -47722,8 +47882,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.04288266825491349
+   "elapsed_sessions": 12,
+   "unreal": 0.01596188207266236
   },
   "2026-11-23:BE": {
    "id": "2026-11-23:BE",
@@ -47862,8 +48022,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.00907227267293309
+   "elapsed_sessions": 12,
+   "unreal": -0.03383174011414514
   },
   "2026-11-23:BMY": {
    "id": "2026-11-23:BMY",
@@ -48152,8 +48312,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.06500796620845528
+   "elapsed_sessions": 12,
+   "unreal": -0.01774797139575368
   },
   "2026-11-23:CBRS": {
    "id": "2026-11-23:CBRS",
@@ -48292,8 +48452,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.048725536350797016
+   "elapsed_sessions": 12,
+   "unreal": -0.00016813504606905116
   },
   "2026-11-23:CEG": {
    "id": "2026-11-23:CEG",
@@ -48432,8 +48592,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.03121951219512198
+   "elapsed_sessions": 12,
+   "unreal": -0.08850731707317072
   },
   "2026-11-23:COHR": {
    "id": "2026-11-23:COHR",
@@ -48454,8 +48614,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.14331845379428243
+   "elapsed_sessions": 12,
+   "unreal": 0.13586285497198203
   },
   "2026-11-23:CRDO": {
    "id": "2026-11-23:CRDO",
@@ -48600,8 +48760,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.08051988725336656
+   "elapsed_sessions": 12,
+   "unreal": 0.04215471343564037
   },
   "2026-11-23:DDOG": {
    "id": "2026-11-23:DDOG",
@@ -49488,8 +49648,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.02985074626865658
+   "elapsed_sessions": 12,
+   "unreal": -0.031183368869936112
   },
   "2026-11-23:GLW": {
    "id": "2026-11-23:GLW",
@@ -49510,8 +49670,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.03549957056971076
+   "elapsed_sessions": 12,
+   "unreal": -0.035785857429143975
   },
   "2026-11-23:GLXY": {
    "id": "2026-11-23:GLXY",
@@ -49642,8 +49802,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.05760940215156474
+   "elapsed_sessions": 12,
+   "unreal": 0.025773674506214483
   },
   "2026-11-23:IONQ": {
    "id": "2026-11-23:IONQ",
@@ -49664,8 +49824,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.4196822594880849
+   "elapsed_sessions": 12,
+   "unreal": 0.3248014121800529
   },
   "2026-11-23:IREN": {
    "id": "2026-11-23:IREN",
@@ -49748,8 +49908,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.003672893559058199
+   "elapsed_sessions": 12,
+   "unreal": -0.03765323992994751
   },
   "2026-11-23:KKR": {
    "id": "2026-11-23:KKR",
@@ -49872,8 +50032,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.03727246460560529
+   "elapsed_sessions": 12,
+   "unreal": -0.015819127419820833
   },
   "2026-11-23:LITE": {
    "id": "2026-11-23:LITE",
@@ -50034,8 +50194,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.08236536430834196
+   "elapsed_sessions": 12,
+   "unreal": 0.042238648363252196
   },
   "2026-11-23:MCHP": {
    "id": "2026-11-23:MCHP",
@@ -50174,8 +50334,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.038371802349804085
+   "elapsed_sessions": 12,
+   "unreal": -0.008145154570452506
   },
   "2026-11-23:MDB": {
    "id": "2026-11-23:MDB",
@@ -50494,8 +50654,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.05665369649805441
+   "elapsed_sessions": 12,
+   "unreal": 0.0034708171206225824
   },
   "2026-11-23:MRVL": {
    "id": "2026-11-23:MRVL",
@@ -50898,8 +51058,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.15225261464199513
+   "elapsed_sessions": 12,
+   "unreal": 0.08135559131134351
   },
   "2026-11-23:NOK": {
    "id": "2026-11-23:NOK",
@@ -50920,8 +51080,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.07972972972972969
+   "elapsed_sessions": 12,
+   "unreal": 0.018918918918918948
   },
   "2026-11-23:NRG": {
    "id": "2026-11-23:NRG",
@@ -51532,8 +51692,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.015110971194711054
+   "elapsed_sessions": 12,
+   "unreal": -0.02927750668975282
   },
   "2026-11-23:ORCL": {
    "id": "2026-11-23:ORCL",
@@ -52112,8 +52272,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.0074918791034781496
+   "elapsed_sessions": 12,
+   "unreal": -0.04890062776564241
   },
   "2026-11-23:QQQ": {
    "id": "2026-11-23:QQQ",
@@ -52134,8 +52294,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.02132679207549537
+   "elapsed_sessions": 12,
+   "unreal": -0.011624273482907177
   },
   "2026-11-23:RIVN": {
    "id": "2026-11-23:RIVN",
@@ -52156,8 +52316,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": -0.030493273542600896
+   "elapsed_sessions": 12,
+   "unreal": -0.012556053811659251
   },
   "2026-11-23:SKHY": {
    "id": "2026-11-23:SKHY",
@@ -52178,8 +52338,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.12456921913087338
+   "elapsed_sessions": 12,
+   "unreal": 0.047490964108598765
   },
   "2026-11-23:SMCI": {
    "id": "2026-11-23:SMCI",
@@ -52546,8 +52706,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.0725365873110817
+   "elapsed_sessions": 12,
+   "unreal": 0.006041392511065835
   },
   "2026-11-23:TER": {
    "id": "2026-11-23:TER",
@@ -52568,8 +52728,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.02538116591928241
+   "elapsed_sessions": 12,
+   "unreal": -0.05183856502242157
   },
   "2026-11-23:TLN": {
    "id": "2026-11-23:TLN",
@@ -52826,8 +52986,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": -0.04219148876483303
+   "elapsed_sessions": 12,
+   "unreal": -0.09035823491457917
   },
   "2026-11-23:TWLO": {
    "id": "2026-11-23:TWLO",
@@ -52966,8 +53126,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": 0.02588880074998201
+   "elapsed_sessions": 12,
+   "unreal": -0.027222903295593737
   },
   "2026-11-23:U": {
    "id": "2026-11-23:U",
@@ -53098,8 +53258,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-24",
-   "elapsed_sessions": 11,
-   "unreal": -0.0017838700591494838
+   "elapsed_sessions": 12,
+   "unreal": -0.040935123462585654
   },
   "2026-11-23:V": {
    "id": "2026-11-23:V",
@@ -53682,10 +53842,122 @@
    "panic_sc": null,
    "panic_sc_filled_after": 0,
    "sig_ok": true,
-   "status": "open",
+   "status": "closed",
+   "exit_why": "停損",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": -0.09718004338394792
+   "exit": "2026-12-10",
+   "hold": 10,
+   "entry_open": 230.5,
+   "exit_open": 197.71,
+   "ret0": -0.14225596529284157,
+   "ret": -0.14396973958796078,
+   "closed_utc": "2026-12-11T00:14:49Z",
+   "bars_used": [
+    [
+     "2026-11-23",
+     220.11,
+     224.58,
+     218.0,
+     223.98,
+     3905600
+    ],
+    [
+     "2026-11-24",
+     222.87,
+     233.69,
+     222.44,
+     232.08,
+     3759400
+    ],
+    [
+     "2026-11-25",
+     230.5,
+     236.8,
+     227.71,
+     232.83,
+     3752600
+    ],
+    [
+     "2026-11-27",
+     232.85,
+     237.0,
+     232.66,
+     234.79,
+     1732500
+    ],
+    [
+     "2026-11-30",
+     232.33,
+     232.8,
+     226.35,
+     226.43,
+     6302500
+    ],
+    [
+     "2026-12-01",
+     224.53,
+     225.47,
+     221.4,
+     223.14,
+     3447300
+    ],
+    [
+     "2026-12-02",
+     223.33,
+     225.29,
+     220.31,
+     222.81,
+     2978800
+    ],
+    [
+     "2026-12-03",
+     215.75,
+     219.03,
+     213.38,
+     217.81,
+     4023700
+    ],
+    [
+     "2026-12-04",
+     218.33,
+     225.8,
+     217.01,
+     218.6,
+     4568900
+    ],
+    [
+     "2026-12-07",
+     221.15,
+     227.29,
+     214.49,
+     214.91,
+     4340700
+    ],
+    [
+     "2026-12-08",
+     214.54,
+     221.59,
+     214.0,
+     220.58,
+     3852200
+    ],
+    [
+     "2026-12-09",
+     217.85,
+     218.55,
+     206.65,
+     208.1,
+     12876100
+    ],
+    [
+     "2026-12-10",
+     197.71,
+     206.66,
+     197.42,
+     204.015,
+     15526064
+    ]
+   ]
   },
   "2026-11-24:BA": {
    "id": "2026-11-24:BA",
@@ -53706,8 +53978,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.006507592190889477
+   "elapsed_sessions": 11,
+   "unreal": -0.020514409668422662
   },
   "2026-11-24:BX": {
    "id": "2026-11-24:BX",
@@ -53846,8 +54118,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.07931908728721493
+   "elapsed_sessions": 11,
+   "unreal": 0.05432814197754432
   },
   "2026-11-24:CI": {
    "id": "2026-11-24:CI",
@@ -54102,10 +54374,122 @@
    "panic_sc": null,
    "panic_sc_filled_after": 0,
    "sig_ok": true,
-   "status": "open",
+   "status": "closed",
+   "exit_why": "停損",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": -0.08189745744904398
+   "exit": "2026-12-10",
+   "hold": 10,
+   "entry_open": 190.36,
+   "exit_open": 172.4,
+   "ret0": -0.09434755200672418,
+   "ret": -0.09615704740731001,
+   "closed_utc": "2026-12-11T00:14:49Z",
+   "bars_used": [
+    [
+     "2026-11-23",
+     183.31,
+     185.83,
+     181.68,
+     185.46,
+     6103700
+    ],
+    [
+     "2026-11-24",
+     183.89,
+     194.83,
+     183.89,
+     193.26,
+     8339800
+    ],
+    [
+     "2026-11-25",
+     190.36,
+     199.63,
+     188.2,
+     197.21,
+     6734500
+    ],
+    [
+     "2026-11-27",
+     197.53,
+     200.39,
+     196.65,
+     198.21,
+     2515300
+    ],
+    [
+     "2026-11-30",
+     196.08,
+     197.9,
+     193.54,
+     193.56,
+     11690200
+    ],
+    [
+     "2026-12-01",
+     191.43,
+     195.4,
+     190.32,
+     194.49,
+     6491700
+    ],
+    [
+     "2026-12-02",
+     193.97,
+     196.57,
+     191.0,
+     192.37,
+     15495300
+    ],
+    [
+     "2026-12-03",
+     172.44,
+     183.14,
+     167.88,
+     182.88,
+     25216600
+    ],
+    [
+     "2026-12-04",
+     183.36,
+     189.9,
+     178.97,
+     180.23,
+     10971800
+    ],
+    [
+     "2026-12-07",
+     184.3,
+     186.41,
+     179.35,
+     180.21,
+     6816800
+    ],
+    [
+     "2026-12-08",
+     181.37,
+     186.47,
+     180.6,
+     183.38,
+     5615200
+    ],
+    [
+     "2026-12-09",
+     181.95,
+     182.39,
+     173.41,
+     174.77,
+     7578000
+    ],
+    [
+     "2026-12-10",
+     172.4,
+     174.43,
+     166.85,
+     169.42,
+     11316538
+    ]
+   ]
   },
   "2026-11-24:DHR": {
    "id": "2026-11-24:DHR",
@@ -54124,10 +54508,122 @@
    "panic_sc": null,
    "panic_sc_filled_after": 0,
    "sig_ok": true,
-   "status": "open",
+   "status": "closed",
+   "exit_why": "頂",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.02438266121868904
+   "exit": "2026-12-10",
+   "hold": 10,
+   "entry_open": 225.16,
+   "exit_open": 228.73,
+   "ret0": 0.01585539172144257,
+   "ret": 0.013825710619101983,
+   "closed_utc": "2026-12-11T00:14:49Z",
+   "bars_used": [
+    [
+     "2026-11-23",
+     225.66,
+     227.37,
+     223.3,
+     225.66,
+     3940700
+    ],
+    [
+     "2026-11-24",
+     226.79,
+     232.6,
+     226.79,
+     229.09,
+     3638200
+    ],
+    [
+     "2026-11-25",
+     225.16,
+     230.36,
+     223.25,
+     227.35,
+     2503400
+    ],
+    [
+     "2026-11-27",
+     228.0,
+     229.25,
+     225.62,
+     228.89,
+     1846900
+    ],
+    [
+     "2026-11-30",
+     229.01,
+     230.55,
+     227.13,
+     228.98,
+     3730700
+    ],
+    [
+     "2026-12-01",
+     230.28,
+     232.47,
+     224.56,
+     224.79,
+     2840500
+    ],
+    [
+     "2026-12-02",
+     226.19,
+     231.51,
+     223.15,
+     228.68,
+     2615600
+    ],
+    [
+     "2026-12-03",
+     227.31,
+     228.86,
+     225.86,
+     228.38,
+     1671200
+    ],
+    [
+     "2026-12-04",
+     228.6,
+     232.84,
+     228.26,
+     232.6,
+     2722800
+    ],
+    [
+     "2026-12-07",
+     232.48,
+     235.98,
+     230.79,
+     233.3,
+     2677400
+    ],
+    [
+     "2026-12-08",
+     232.44,
+     236.88,
+     231.66,
+     235.62,
+     2335300
+    ],
+    [
+     "2026-12-09",
+     236.0,
+     236.0,
+     227.96,
+     230.65,
+     2714400
+    ],
+    [
+     "2026-12-10",
+     228.73,
+     229.92,
+     221.845,
+     222.15,
+     3234035
+    ]
+   ]
   },
   "2026-11-24:F": {
    "id": "2026-11-24:F",
@@ -54148,8 +54644,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": -0.032745591939546626
+   "elapsed_sessions": 11,
+   "unreal": -0.04198152812762379
   },
   "2026-11-24:GD": {
    "id": "2026-11-24:GD",
@@ -54626,8 +55122,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.0019145907473310242
+   "elapsed_sessions": 11,
+   "unreal": -0.02492526690391461
   },
   "2026-11-24:LMT": {
    "id": "2026-11-24:LMT",
@@ -54766,8 +55262,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.05007526030755871
+   "elapsed_sessions": 11,
+   "unreal": 0.029343761153267423
   },
   "2026-11-24:MRK": {
    "id": "2026-11-24:MRK",
@@ -55164,8 +55660,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": -0.008388675288360625
+   "elapsed_sessions": 11,
+   "unreal": -0.01957357567284157
   },
   "2026-11-24:PINS": {
    "id": "2026-11-24:PINS",
@@ -55398,8 +55894,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.06948539129373965
+   "elapsed_sessions": 11,
+   "unreal": 0.05280279771465746
   },
   "2026-11-24:RTX": {
    "id": "2026-11-24:RTX",
@@ -55538,8 +56034,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.00809410748974737
+   "elapsed_sessions": 11,
+   "unreal": -0.0021584286639326766
   },
   "2026-11-24:SPGI": {
    "id": "2026-11-24:SPGI",
@@ -55662,8 +56158,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.08966235861582161
+   "elapsed_sessions": 11,
+   "unreal": 0.06850305036890125
   },
   "2026-11-24:SWKS": {
    "id": "2026-11-24:SWKS",
@@ -55770,8 +56266,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": 0.0694195021585815
+   "elapsed_sessions": 11,
+   "unreal": 0.028804871377091645
   },
   "2026-11-24:UPS": {
    "id": "2026-11-24:UPS",
@@ -55988,8 +56484,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-25",
-   "elapsed_sessions": 10,
-   "unreal": -0.0033902561526870656
+   "elapsed_sessions": 11,
+   "unreal": -0.03553490708186835
   },
   "2026-11-24:XPEV": {
    "id": "2026-11-24:XPEV",
@@ -56308,8 +56804,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-27",
-   "elapsed_sessions": 9,
-   "unreal": 0.02927152317880788
+   "elapsed_sessions": 10,
+   "unreal": 0.003841059602649022
   },
   "2026-11-25:DKNG": {
    "id": "2026-11-25:DKNG",
@@ -57552,8 +58048,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-30",
-   "elapsed_sessions": 8,
-   "unreal": -0.03098699311400166
+   "elapsed_sessions": 9,
+   "unreal": -0.03481254781943377
   },
   "2026-11-27:HOOD": {
    "id": "2026-11-27:HOOD",
@@ -58334,8 +58830,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-30",
-   "elapsed_sessions": 8,
-   "unreal": 0.07871025568449852
+   "elapsed_sessions": 9,
+   "unreal": 0.043423907915841164
   },
   "2026-11-27:SOFI": {
    "id": "2026-11-27:SOFI",
@@ -58442,8 +58938,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-11-30",
-   "elapsed_sessions": 8,
-   "unreal": 0.01871101871101888
+   "elapsed_sessions": 9,
+   "unreal": -0.03898128898128894
   },
   "2026-11-30:BTBT": {
    "id": "2026-11-30:BTBT",
@@ -58636,8 +59132,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-02",
-   "elapsed_sessions": 6,
-   "unreal": 0.016102049351735648
+   "elapsed_sessions": 7,
+   "unreal": 0.021329987452948673
   },
   "2026-12-01:KO": {
    "id": "2026-12-01:KO",
@@ -58658,8 +59154,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-02",
-   "elapsed_sessions": 6,
-   "unreal": 0.01671957671957669
+   "elapsed_sessions": 7,
+   "unreal": 0.0071957671957672
   },
   "2026-12-01:WMT": {
    "id": "2026-12-01:WMT",
@@ -58680,8 +59176,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-02",
-   "elapsed_sessions": 6,
-   "unreal": -0.007314195831694903
+   "elapsed_sessions": 7,
+   "unreal": -0.019897758552890332
   },
   "2026-12-02:MCD": {
    "id": "2026-12-02:MCD",
@@ -58787,8 +59283,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-04",
-   "elapsed_sessions": 4,
-   "unreal": 0.007176349496797796
+   "elapsed_sessions": 5,
+   "unreal": -0.0238163311985361
   },
   "2026-12-03:GILD": {
    "id": "2026-12-03:GILD",
@@ -58808,8 +59304,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-04",
-   "elapsed_sessions": 4,
-   "unreal": -0.012091898428053138
+   "elapsed_sessions": 5,
+   "unreal": -0.024644440605746554
   },
   "2026-12-03:TJX": {
    "id": "2026-12-03:TJX",
@@ -58829,8 +59325,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-04",
-   "elapsed_sessions": 4,
-   "unreal": -0.00942988770515385
+   "elapsed_sessions": 5,
+   "unreal": -0.04254247048661097
   },
   "2026-12-04:F": {
    "id": "2026-12-04:F",
@@ -58851,8 +59347,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-07",
-   "elapsed_sessions": 3,
-   "unreal": -0.035175879396984966
+   "elapsed_sessions": 4,
+   "unreal": -0.04438860971524283
   },
   "2026-12-04:GILD": {
    "id": "2026-12-04:GILD",
@@ -58873,8 +59369,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-07",
-   "elapsed_sessions": 3,
-   "unreal": -0.021054433413214668
+   "elapsed_sessions": 4,
+   "unreal": -0.03349309597169925
   },
   "2026-12-04:ICE": {
    "id": "2026-12-04:ICE",
@@ -58895,8 +59391,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-07",
-   "elapsed_sessions": 3,
-   "unreal": 0.03039292510914593
+   "elapsed_sessions": 4,
+   "unreal": 0.013657226015896029
   },
   "2026-12-04:LYFT": {
    "id": "2026-12-04:LYFT",
@@ -58987,8 +59483,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-07",
-   "elapsed_sessions": 3,
-   "unreal": -0.018486523842432656
+   "elapsed_sessions": 4,
+   "unreal": -0.05736005528680033
   },
   "2026-12-04:WMT": {
    "id": "2026-12-04:WMT",
@@ -59009,8 +59505,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-07",
-   "elapsed_sessions": 3,
-   "unreal": -0.01529099703541903
+   "elapsed_sessions": 4,
+   "unreal": -0.027773443594944602
   },
   "2026-12-07:COIN": {
    "id": "2026-12-07:COIN",
@@ -59031,8 +59527,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": 0.09025380710659903
+   "elapsed_sessions": 3,
+   "unreal": 0.021218274111675095
   },
   "2026-12-07:FDX": {
    "id": "2026-12-07:FDX",
@@ -59053,8 +59549,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": -0.015481265425173807
+   "elapsed_sessions": 3,
+   "unreal": -0.038366614314561454
   },
   "2026-12-07:HD": {
    "id": "2026-12-07:HD",
@@ -59075,8 +59571,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": -0.0030141037306642415
+   "elapsed_sessions": 3,
+   "unreal": -0.01856801637852601
   },
   "2026-12-07:JD": {
    "id": "2026-12-07:JD",
@@ -59097,8 +59593,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": 0.021161985378991943
+   "elapsed_sessions": 3,
+   "unreal": 0.015005771450558036
   },
   "2026-12-07:LOW": {
    "id": "2026-12-07:LOW",
@@ -59119,8 +59615,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": 0.008751233323323726
+   "elapsed_sessions": 3,
+   "unreal": -0.020247951610827597
   },
   "2026-12-07:LUV": {
    "id": "2026-12-07:LUV",
@@ -59141,8 +59637,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": -0.06483300589390961
+   "elapsed_sessions": 3,
+   "unreal": -0.10630866623008084
   },
   "2026-12-07:PDD": {
    "id": "2026-12-07:PDD",
@@ -59163,8 +59659,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": 0.031004164738547058
+   "elapsed_sessions": 3,
+   "unreal": 0.011800092549745456
   },
   "2026-12-07:PTC": {
    "id": "2026-12-07:PTC",
@@ -59185,8 +59681,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-08",
-   "elapsed_sessions": 2,
-   "unreal": 0.0028018339276616455
+   "elapsed_sessions": 3,
+   "unreal": -0.0006113092205807247
   },
   "2026-12-08:AAPL": {
    "id": "2026-12-08:AAPL",
@@ -59207,8 +59703,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.0036486027831202916
+   "elapsed_sessions": 2,
+   "unreal": -0.03430817965833233
   },
   "2026-12-08:CDNS": {
    "id": "2026-12-08:CDNS",
@@ -59229,8 +59725,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.0061504142766093395
+   "elapsed_sessions": 2,
+   "unreal": -0.05248565965583185
   },
   "2026-12-08:JOBY": {
    "id": "2026-12-08:JOBY",
@@ -59251,8 +59747,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.023809523809523725
+   "elapsed_sessions": 2,
+   "unreal": -0.0714285714285714
   },
   "2026-12-08:MDB": {
    "id": "2026-12-08:MDB",
@@ -59273,8 +59769,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.023096696151810425
+   "elapsed_sessions": 2,
+   "unreal": -0.017161865880396254
   },
   "2026-12-08:MSFT": {
    "id": "2026-12-08:MSFT",
@@ -59295,8 +59791,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.01687600644122389
+   "elapsed_sessions": 2,
+   "unreal": -0.051851851851851816
   },
   "2026-12-08:NXPI": {
    "id": "2026-12-08:NXPI",
@@ -59317,8 +59813,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.039384444532582386
+   "elapsed_sessions": 2,
+   "unreal": -0.0034506008804982002
   },
   "2026-12-08:ORCL": {
    "id": "2026-12-08:ORCL",
@@ -59339,8 +59835,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.020439605587510234
+   "elapsed_sessions": 2,
+   "unreal": -0.006162695152013065
   },
   "2026-12-08:SBUX": {
    "id": "2026-12-08:SBUX",
@@ -59361,8 +59857,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.0036873156342183133
+   "elapsed_sessions": 2,
+   "unreal": -0.03954646017699126
   },
   "2026-12-08:SCHW": {
    "id": "2026-12-08:SCHW",
@@ -59383,8 +59879,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.008386411889596657
+   "elapsed_sessions": 2,
+   "unreal": -0.01847133757961794
   },
   "2026-12-08:SNPS": {
    "id": "2026-12-08:SNPS",
@@ -59405,8 +59901,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.014035476718403439
+   "elapsed_sessions": 2,
+   "unreal": -0.019135254988913553
   },
   "2026-12-08:SOFI": {
    "id": "2026-12-08:SOFI",
@@ -59427,8 +59923,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.010614101592115288
+   "elapsed_sessions": 2,
+   "unreal": -0.04094010614101584
   },
   "2026-12-08:SPCX": {
    "id": "2026-12-08:SPCX",
@@ -59449,8 +59945,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.03963230861965039
+   "elapsed_sessions": 2,
+   "unreal": 0.0489752863170585
   },
   "2026-12-08:TLN": {
    "id": "2026-12-08:TLN",
@@ -59471,8 +59967,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": 0.04031438071944815
+   "elapsed_sessions": 2,
+   "unreal": -0.016241171782681474
   },
   "2026-12-08:UNP": {
    "id": "2026-12-08:UNP",
@@ -59493,8 +59989,8 @@
    "sig_ok": true,
    "status": "open",
    "entry": "2026-12-09",
-   "elapsed_sessions": 1,
-   "unreal": -0.002552756977535764
+   "elapsed_sessions": 2,
+   "unreal": -0.03138189244383949
   },
   "2026-12-09:AAL": {
    "id": "2026-12-09:AAL",
@@ -59511,11 +60007,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.005217976771587196
   },
   "2026-12-09:AAOI": {
    "id": "2026-12-09:AAOI",
@@ -59532,11 +60029,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.044370493621741613
   },
   "2026-12-09:ACHR": {
    "id": "2026-12-09:ACHR",
@@ -59553,11 +60051,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.0031250000000000444
   },
   "2026-12-09:AEHR": {
    "id": "2026-12-09:AEHR",
@@ -59574,11 +60073,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.019915910599690112
   },
   "2026-12-09:ALAB": {
    "id": "2026-12-09:ALAB",
@@ -59595,11 +60095,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.04521276595744683
   },
   "2026-12-09:BLK": {
    "id": "2026-12-09:BLK",
@@ -59616,11 +60117,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.02874438064717133
   },
   "2026-12-09:BMNR": {
    "id": "2026-12-09:BMNR",
@@ -59637,11 +60139,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.03798513625103217
   },
   "2026-12-09:CORZ": {
    "id": "2026-12-09:CORZ",
@@ -59658,11 +60161,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.03565217391304354
   },
   "2026-12-09:DAL": {
    "id": "2026-12-09:DAL",
@@ -59679,11 +60183,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.01000370507595405
   },
   "2026-12-09:GLXY": {
    "id": "2026-12-09:GLXY",
@@ -59700,11 +60205,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.04730052556139508
   },
   "2026-12-09:GS": {
    "id": "2026-12-09:GS",
@@ -59721,11 +60227,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.016004978220286237
   },
   "2026-12-09:IREN": {
    "id": "2026-12-09:IREN",
@@ -59742,11 +60249,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.005788712011577379
   },
   "2026-12-09:LCID": {
    "id": "2026-12-09:LCID",
@@ -59763,11 +60271,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": 0.15116279069767447
   },
   "2026-12-09:LOW": {
    "id": "2026-12-09:LOW",
@@ -59784,11 +60293,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.014200621546961445
   },
   "2026-12-09:LULU": {
    "id": "2026-12-09:LULU",
@@ -59805,11 +60315,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.03424938474159134
   },
   "2026-12-09:LUNR": {
    "id": "2026-12-09:LUNR",
@@ -59826,11 +60337,12 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.018398806563898584
   },
   "2026-12-09:MARA": {
    "id": "2026-12-09:MARA",
@@ -59847,16 +60359,537 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.048689138576779034
+  },
+  "2026-12-09:OKLO": {
+   "id": "2026-12-09:OKLO",
+   "date": "2026-12-09",
+   "sym": "OKLO",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.45,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.03563941299790352
+  },
+  "2026-12-09:OPEN": {
+   "id": "2026-12-09:OPEN",
+   "date": "2026-12-09",
+   "sym": "OPEN",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.42,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.09999999999999998
+  },
+  "2026-12-09:PL": {
+   "id": "2026-12-09:PL",
+   "date": "2026-12-09",
+   "sym": "PL",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.5,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": 0.029142381348875812
+  },
+  "2026-12-09:POET": {
+   "id": "2026-12-09:POET",
+   "date": "2026-12-09",
+   "sym": "POET",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.44,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.0025510204081632404
+  },
+  "2026-12-09:QCOM": {
+   "id": "2026-12-09:QCOM",
+   "date": "2026-12-09",
+   "sym": "QCOM",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.52,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.030681890667857425
+  },
+  "2026-12-09:RIOT": {
+   "id": "2026-12-09:RIOT",
+   "date": "2026-12-09",
+   "sym": "RIOT",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.5,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.03101196953210017
+  },
+  "2026-12-09:RUN": {
+   "id": "2026-12-09:RUN",
+   "date": "2026-12-09",
+   "sym": "RUN",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.47,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.0014025245441794398
+  },
+  "2026-12-09:SBET": {
+   "id": "2026-12-09:SBET",
+   "date": "2026-12-09",
+   "sym": "SBET",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.44,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.016129032258064613
+  },
+  "2026-12-09:SLB": {
+   "id": "2026-12-09:SLB",
+   "date": "2026-12-09",
+   "sym": "SLB",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "agree",
+   "p": 0.57,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.030391340549542067
+  },
+  "2026-12-09:SMCI": {
+   "id": "2026-12-09:SMCI",
+   "date": "2026-12-09",
+   "sym": "SMCI",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.47,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.042789901583226375
+  },
+  "2026-12-09:STX": {
+   "id": "2026-12-09:STX",
+   "date": "2026-12-09",
+   "sym": "STX",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": false,
+   "v": "disagree",
+   "p": 0.5,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.03597630875047764
+  },
+  "2026-12-09:UAL": {
+   "id": "2026-12-09:UAL",
+   "date": "2026-12-09",
+   "sym": "UAL",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": false,
+   "v": "disagree",
+   "p": 0.53,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.02295552367288367
+  },
+  "2026-12-09:UPS": {
+   "id": "2026-12-09:UPS",
+   "date": "2026-12-09",
+   "sym": "UPS",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "agree",
+   "p": 0.62,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.016831683168316736
+  },
+  "2026-12-09:VRT": {
+   "id": "2026-12-09:VRT",
+   "date": "2026-12-09",
+   "sym": "VRT",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.5,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.055099778270509936
+  },
+  "2026-12-09:WOLF": {
+   "id": "2026-12-09:WOLF",
+   "date": "2026-12-09",
+   "sym": "WOLF",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": false,
+   "v": "disagree",
+   "p": 0.44,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.01175841795831123
+  },
+  "2026-12-09:WULF": {
+   "id": "2026-12-09:WULF",
+   "date": "2026-12-09",
+   "sym": "WULF",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.47,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "panic_sc_filled_after": 0,
+   "sig_ok": true,
+   "status": "open",
+   "entry": "2026-12-10",
+   "elapsed_sessions": 1,
+   "unreal": -0.05380333951762528
+  },
+  "2026-12-10:AMGN": {
+   "id": "2026-12-10:AMGN",
+   "date": "2026-12-10",
+   "sym": "AMGN",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": false,
+   "v": "agree",
+   "p": 0.58,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
    "sig_ok": true,
    "status": "open",
    "entry": null,
    "elapsed_sessions": 0,
    "unreal": null
   },
-  "2026-12-09:OKLO": {
-   "id": "2026-12-09:OKLO",
-   "date": "2026-12-09",
-   "sym": "OKLO",
+  "2026-12-10:COST": {
+   "id": "2026-12-10:COST",
+   "date": "2026-12-10",
+   "sym": "COST",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "agree",
+   "p": 0.57,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:HON": {
+   "id": "2026-12-10:HON",
+   "date": "2026-12-10",
+   "sym": "HON",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.48,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:LLY": {
+   "id": "2026-12-10:LLY",
+   "date": "2026-12-10",
+   "sym": "LLY",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.52,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:MA": {
+   "id": "2026-12-10:MA",
+   "date": "2026-12-10",
+   "sym": "MA",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": false,
+   "v": "agree",
+   "p": 0.57,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:MAR": {
+   "id": "2026-12-10:MAR",
+   "date": "2026-12-10",
+   "sym": "MAR",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": false,
+   "v": "disagree",
+   "p": 0.53,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:MMM": {
+   "id": "2026-12-10:MMM",
+   "date": "2026-12-10",
+   "sym": "MMM",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.5,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:MRNA": {
+   "id": "2026-12-10:MRNA",
+   "date": "2026-12-10",
+   "sym": "MRNA",
+   "kind": "回",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.48,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:NIO": {
+   "id": "2026-12-10:NIO",
+   "date": "2026-12-10",
+   "sym": "NIO",
    "kind": "底",
    "type": "stock",
    "style": "b",
@@ -59874,163 +60907,16 @@
    "elapsed_sessions": 0,
    "unreal": null
   },
-  "2026-12-09:OPEN": {
-   "id": "2026-12-09:OPEN",
-   "date": "2026-12-09",
-   "sym": "OPEN",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.42,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:PL": {
-   "id": "2026-12-09:PL",
-   "date": "2026-12-09",
-   "sym": "PL",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.5,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:POET": {
-   "id": "2026-12-09:POET",
-   "date": "2026-12-09",
-   "sym": "POET",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.44,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:QCOM": {
-   "id": "2026-12-09:QCOM",
-   "date": "2026-12-09",
-   "sym": "QCOM",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.52,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:RIOT": {
-   "id": "2026-12-09:RIOT",
-   "date": "2026-12-09",
-   "sym": "RIOT",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.5,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:RUN": {
-   "id": "2026-12-09:RUN",
-   "date": "2026-12-09",
-   "sym": "RUN",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.47,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:SBET": {
-   "id": "2026-12-09:SBET",
-   "date": "2026-12-09",
-   "sym": "SBET",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.44,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:SLB": {
-   "id": "2026-12-09:SLB",
-   "date": "2026-12-09",
-   "sym": "SLB",
-   "kind": "底",
+  "2026-12-10:PG": {
+   "id": "2026-12-10:PG",
+   "date": "2026-12-10",
+   "sym": "PG",
+   "kind": "回",
    "type": "stock",
    "style": "b",
    "displayed_buy": true,
    "v": "agree",
-   "p": 0.57,
+   "p": 0.6,
    "model": "claude-opus-5-5",
    "protocol": "v2",
    "late": false,
@@ -60042,16 +60928,16 @@
    "elapsed_sessions": 0,
    "unreal": null
   },
-  "2026-12-09:SMCI": {
-   "id": "2026-12-09:SMCI",
-   "date": "2026-12-09",
-   "sym": "SMCI",
-   "kind": "底",
+  "2026-12-10:SPGI": {
+   "id": "2026-12-10:SPGI",
+   "date": "2026-12-10",
+   "sym": "SPGI",
+   "kind": "回",
    "type": "stock",
    "style": "b",
    "displayed_buy": true,
    "v": "disagree",
-   "p": 0.47,
+   "p": 0.53,
    "model": "claude-opus-5-5",
    "protocol": "v2",
    "late": false,
@@ -60063,14 +60949,14 @@
    "elapsed_sessions": 0,
    "unreal": null
   },
-  "2026-12-09:STX": {
-   "id": "2026-12-09:STX",
-   "date": "2026-12-09",
-   "sym": "STX",
-   "kind": "底",
+  "2026-12-10:TGT": {
+   "id": "2026-12-10:TGT",
+   "date": "2026-12-10",
+   "sym": "TGT",
+   "kind": "回",
    "type": "stock",
    "style": "b",
-   "displayed_buy": false,
+   "displayed_buy": true,
    "v": "disagree",
    "p": 0.5,
    "model": "claude-opus-5-5",
@@ -60084,11 +60970,11 @@
    "elapsed_sessions": 0,
    "unreal": null
   },
-  "2026-12-09:UAL": {
-   "id": "2026-12-09:UAL",
-   "date": "2026-12-09",
-   "sym": "UAL",
-   "kind": "底",
+  "2026-12-10:WMT": {
+   "id": "2026-12-10:WMT",
+   "date": "2026-12-10",
+   "sym": "WMT",
+   "kind": "回",
    "type": "stock",
    "style": "b",
    "displayed_buy": false,
@@ -60105,74 +60991,32 @@
    "elapsed_sessions": 0,
    "unreal": null
   },
-  "2026-12-09:UPS": {
-   "id": "2026-12-09:UPS",
-   "date": "2026-12-09",
-   "sym": "UPS",
+  "2026-12-10:XPEV": {
+   "id": "2026-12-10:XPEV",
+   "date": "2026-12-10",
+   "sym": "XPEV",
+   "kind": "底",
+   "type": "stock",
+   "style": "b",
+   "displayed_buy": true,
+   "v": "disagree",
+   "p": 0.45,
+   "model": "claude-opus-5-5",
+   "protocol": "v2",
+   "late": false,
+   "late_verified": true,
+   "panic_sc": null,
+   "sig_ok": true,
+   "status": "open",
+   "entry": null,
+   "elapsed_sessions": 0,
+   "unreal": null
+  },
+  "2026-12-10:ZS": {
+   "id": "2026-12-10:ZS",
+   "date": "2026-12-10",
+   "sym": "ZS",
    "kind": "回",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "agree",
-   "p": 0.62,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:VRT": {
-   "id": "2026-12-09:VRT",
-   "date": "2026-12-09",
-   "sym": "VRT",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": true,
-   "v": "disagree",
-   "p": 0.5,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:WOLF": {
-   "id": "2026-12-09:WOLF",
-   "date": "2026-12-09",
-   "sym": "WOLF",
-   "kind": "底",
-   "type": "stock",
-   "style": "b",
-   "displayed_buy": false,
-   "v": "disagree",
-   "p": 0.44,
-   "model": "claude-opus-5-5",
-   "protocol": "v2",
-   "late": false,
-   "late_verified": true,
-   "panic_sc": null,
-   "sig_ok": true,
-   "status": "open",
-   "entry": null,
-   "elapsed_sessions": 0,
-   "unreal": null
-  },
-  "2026-12-09:WULF": {
-   "id": "2026-12-09:WULF",
-   "date": "2026-12-09",
-   "sym": "WULF",
-   "kind": "底",
    "type": "stock",
    "style": "b",
    "displayed_buy": true,
