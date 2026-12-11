@@ -1,18 +1,22 @@
 {
  "asof": "2026-12-10",
  "protocol": "v2",
- "status": "pending_verdict",
- "updated_utc": "2026-12-11T00:13:59Z",
+ "status": "locked",
+ "updated_utc": "2026-12-11T00:14:23Z",
  "test": false,
  "n": 15,
- "n_fresh": 267,
- "n_fail": 1,
- "pending_sha256": "a62be08dabb28023690666b08a065f500570be9af3c1109869f27a26562b57af",
- "deadline_utc": "2026-12-11T14:30:00Z",
+ "n_agree": 4,
+ "verdicts_sha256": "98ceb6cfea4e4b24f84a1e5c1c5c3942fa32f317bbc08357096f6c77feaaf31f",
+ "locked_local_utc": "2026-12-11T00:14:23Z",
+ "late_local": false,
  "history": [
   {
    "status": "pending_verdict",
    "utc": "2026-12-11T00:13:59Z"
+  },
+  {
+   "status": "locked",
+   "utc": "2026-12-11T00:14:23Z"
   }
  ]
 }
