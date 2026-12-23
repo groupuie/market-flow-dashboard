@@ -1,38 +1,38 @@
 {
- "updated_utc": "2026-12-22 03:25:34",
+ "updated_utc": "2026-12-23 02:41:35",
  "spec": "手冊 v0.2 技術判斷(確定性規則引擎)",
- "latest_session": "2026-12-21",
+ "latest_session": "2026-12-22",
  "symbols": {
   "MU": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 800.0,
-   "sma20": 725.759,
-   "sd20": 62.215,
-   "upper": 850.189,
-   "lower": 601.328,
-   "sma50": 787.259,
-   "sma50_10ago": 847.169,
-   "pctb": 0.7983,
-   "bw": 0.3429,
+   "asof": "2026-12-22",
+   "close": 773.915,
+   "sma20": 729.069,
+   "sd20": 62.924,
+   "upper": 854.917,
+   "lower": 603.221,
+   "sma50": 782.96,
+   "sma50_10ago": 839.396,
+   "pctb": 0.6782,
+   "bw": 0.3452,
    "squeeze": false,
    "bw_min60": 0.1799,
    "regime": "cycle",
-   "td_buy": 0,
-   "td_sell": 7,
+   "td_buy": 1,
+   "td_sell": 0,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": -288.3,
-    "flow20_norm": -6.9624,
-    "slope5_musd": 257.2,
-    "vol20": 41407958.0
+    "flow20_musd": -279.6,
+    "flow20_norm": -6.9153,
+    "slope5_musd": 459.9,
+    "vol20": 40431918.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 34.56,
+    "chg20_pct": 9.36,
     "max20_close": 859.81
    },
    "paths": {
@@ -49,13 +49,13 @@
      },
      {
       "k": "近10日 %B≤0.35或squeeze",
-      "ok": true,
-      "v": "min%B=0.33"
+      "ok": false,
+      "v": "min%B=0.55"
      },
      {
       "k": "近10日 flow20>0",
       "ok": false,
-      "v": "now=-6.9624"
+      "v": "now=-6.9153"
      }
     ],
     "cycle": [
@@ -67,17 +67,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.80 sq=False"
+      "v": "%B=0.68 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=0"
+      "v": "max=1"
      },
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=-6.9624,20日漲跌=34.6%"
+      "v": "flow20=-6.9153,20日漲跌=9.4%"
      }
     ],
     "disaster": [
@@ -94,12 +94,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=800.00 下軌=601.33"
+      "v": "C=773.91 下軌=603.22"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": true,
-      "v": "257.2$M"
+      "v": "459.9$M"
      }
     ]
    },
@@ -107,16 +107,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=7,%B=0.80"
+     "v": "maxTD賣=7,%B=0.68"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=800.00,max20×0.99=851.21,flow20=-6.9624"
+     "v": "C=773.91,max20×0.99=851.21,flow20=-6.9153"
     }
    },
    "swing_top": {
-    "ext_pct": 1.62,
+    "ext_pct": -1.16,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-10-09",
@@ -130,7 +130,7 @@
    },
    "earnings": {
     "date": "2027-03-24",
-    "days_cal": 93,
+    "days_cal": 92,
     "veto": false
    },
    "atm_flag": false,
@@ -148,39 +148,39 @@
    },
    "exit_on": false,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 601 附近",
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 603 附近",
    "earnings_src": "yahoo"
   },
   "SNDK": {
    "insufficient": false,
-   "bars_n": 466,
-   "asof": "2026-12-21",
-   "close": 91.85,
-   "sma20": 89.401,
-   "sd20": 6.747,
-   "upper": 102.896,
-   "lower": 75.907,
-   "sma50": 119.075,
-   "sma50_10ago": 143.517,
-   "pctb": 0.5907,
-   "bw": 0.3019,
+   "bars_n": 467,
+   "asof": "2026-12-22",
+   "close": 86.34,
+   "sma20": 89.333,
+   "sd20": 6.771,
+   "upper": 102.875,
+   "lower": 75.791,
+   "sma50": 117.083,
+   "sma50_10ago": 141.027,
+   "pctb": 0.3895,
+   "bw": 0.3032,
    "squeeze": false,
    "bw_min60": 0.2209,
    "regime": "cycle",
-   "td_buy": 0,
-   "td_sell": 4,
+   "td_buy": 1,
+   "td_sell": 0,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": -586.1,
-    "flow20_norm": -5.0686,
-    "slope5_musd": -154.6,
-    "vol20": 115633308.0
+    "flow20_musd": -583.7,
+    "flow20_norm": -5.1152,
+    "slope5_musd": -108.9,
+    "vol20": 114110930.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 15.91,
+    "chg20_pct": -1.56,
     "max20_close": 102.46
    },
    "paths": {
@@ -203,7 +203,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": false,
-      "v": "now=-5.0686"
+      "v": "now=-5.1152"
      }
     ],
     "cycle": [
@@ -215,17 +215,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.59 sq=False"
+      "v": "%B=0.39 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=7"
+      "v": "max=1"
      },
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=-5.0686,20日漲跌=15.9%"
+      "v": "flow20=-5.1152,20日漲跌=-1.6%"
      }
     ],
     "disaster": [
@@ -242,12 +242,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=91.85 下軌=75.91"
+      "v": "C=86.34 下軌=75.79"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": false,
-      "v": "-154.6$M"
+      "v": "-108.9$M"
      }
     ]
    },
@@ -255,16 +255,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=4,%B=0.59"
+     "v": "maxTD賣=4,%B=0.39"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=91.85,max20×0.99=101.44,flow20=-5.0686"
+     "v": "C=86.34,max20×0.99=101.44,flow20=-5.1152"
     }
    },
    "swing_top": {
-    "ext_pct": -22.86,
+    "ext_pct": -26.26,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-10-05",
@@ -278,7 +278,7 @@
    },
    "earnings": {
     "date": "2027-02-10",
-    "days_cal": 51,
+    "days_cal": 50,
     "veto": false
    },
    "atm_flag": false,
@@ -302,33 +302,33 @@
   "WDC": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 366.45,
-   "sma20": 318.146,
-   "sd20": 28.666,
-   "upper": 375.478,
-   "lower": 260.814,
-   "sma50": 326.365,
-   "sma50_10ago": 346.076,
-   "pctb": 0.9213,
-   "bw": 0.3604,
+   "asof": "2026-12-22",
+   "close": 351.5,
+   "sma20": 320.866,
+   "sd20": 29.117,
+   "upper": 379.1,
+   "lower": 262.633,
+   "sma50": 325.657,
+   "sma50_10ago": 342.982,
+   "pctb": 0.763,
+   "bw": 0.363,
    "squeeze": false,
-   "bw_min60": 0.1658,
+   "bw_min60": 0.1659,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 4,
+   "td_sell": 5,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 155.7,
-    "flow20_norm": 22.7584,
-    "slope5_musd": 30.8,
-    "vol20": 6841423.0
+    "flow20_musd": 157.2,
+    "flow20_norm": 23.1649,
+    "slope5_musd": 57.4,
+    "vol20": 6786143.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 40.42,
+    "chg20_pct": 18.31,
     "max20_close": 380.03
    },
    "paths": {
@@ -351,7 +351,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=22.7584"
+      "v": "now=23.1649"
      }
     ],
     "cycle": [
@@ -363,17 +363,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.92 sq=False"
+      "v": "%B=0.76 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=1"
+      "v": "max=0"
      },
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=22.7584,20日漲跌=40.4%"
+      "v": "flow20=23.1649,20日漲跌=18.3%"
      }
     ],
     "disaster": [
@@ -390,12 +390,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=366.45 下軌=260.81"
+      "v": "C=351.50 下軌=262.63"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": true,
-      "v": "30.8$M"
+      "v": "57.4$M"
      }
     ]
    },
@@ -403,18 +403,18 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=4,%B=0.92"
+     "v": "maxTD賣=5,%B=0.76"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=366.45,max20×0.99=376.23,flow20=22.7584"
+     "v": "C=351.50,max20×0.99=376.23,flow20=23.1649"
     }
    },
    "swing_top": {
-    "ext_pct": 12.28,
+    "ext_pct": 7.94,
     "watch": true,
-    "confirm_level": 318.146,
+    "confirm_level": 320.866,
     "last_confirm_d": "2026-06-10",
     "last_confirm_peak_d": "2026-06-03",
     "last_confirm_peak_c": 593.765,
@@ -424,7 +424,7 @@
    },
    "earnings": {
     "date": "2027-01-28",
-    "days_cal": 38,
+    "days_cal": 37,
     "veto": false
    },
    "atm_flag": false,
@@ -442,39 +442,39 @@
    },
    "exit_on": false,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 12%,若收破中軌 318.15 即確認波段頂;災後路徑觀察價位=下軌 261 附近",
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 8%,若收破中軌 320.87 即確認波段頂;災後路徑觀察價位=下軌 263 附近",
    "earnings_src": "yahoo"
   },
   "MRVL": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 174.9,
-   "sma20": 151.884,
-   "sd20": 12.364,
-   "upper": 176.612,
-   "lower": 127.156,
-   "sma50": 177.638,
-   "sma50_10ago": 200.334,
-   "pctb": 0.9654,
-   "bw": 0.3256,
+   "asof": "2026-12-22",
+   "close": 161.53,
+   "sma20": 152.723,
+   "sd20": 12.42,
+   "upper": 177.564,
+   "lower": 127.883,
+   "sma50": 175.552,
+   "sma50_10ago": 198.233,
+   "pctb": 0.6773,
+   "bw": 0.3253,
    "squeeze": false,
    "bw_min60": 0.1809,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 4,
+   "td_sell": 5,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 62.1,
-    "flow20_norm": 2.1996,
-    "slope5_musd": 70.7,
-    "vol20": 28232598.0
+    "flow20_musd": 69.5,
+    "flow20_norm": 2.5172,
+    "slope5_musd": 84.3,
+    "vol20": 27610578.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 43.03,
+    "chg20_pct": 11.6,
     "max20_close": 176.685
    },
    "paths": {
@@ -497,7 +497,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=2.1996"
+      "v": "now=2.5172"
      }
     ],
     "cycle": [
@@ -509,17 +509,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.97 sq=False"
+      "v": "%B=0.68 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=1"
+      "v": "max=0"
      },
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=2.1996,20日漲跌=43.0%"
+      "v": "flow20=2.5172,20日漲跌=11.6%"
      }
     ],
     "disaster": [
@@ -536,12 +536,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=174.90 下軌=127.16"
+      "v": "C=161.53 下軌=127.88"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": true,
-      "v": "70.7$M"
+      "v": "84.3$M"
      }
     ]
    },
@@ -549,16 +549,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=4,%B=0.97"
+     "v": "maxTD賣=5,%B=0.68"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=174.90,max20×0.99=174.92,flow20=2.1996"
+     "v": "C=161.53,max20×0.99=174.92,flow20=2.5172"
     }
    },
    "swing_top": {
-    "ext_pct": -1.54,
+    "ext_pct": -7.99,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-10-14",
@@ -572,7 +572,7 @@
    },
    "earnings": {
     "date": "2027-03-04",
-    "days_cal": 73,
+    "days_cal": 72,
     "veto": false
    },
    "atm_flag": false,
@@ -590,39 +590,39 @@
    },
    "exit_on": false,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 127 附近",
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 128 附近",
    "earnings_src": "yahoo"
   },
   "LITE": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 688.78,
-   "sma20": 581.065,
-   "sd20": 59.138,
-   "upper": 699.342,
-   "lower": 462.788,
-   "sma50": 666.26,
-   "sma50_10ago": 753.219,
-   "pctb": 0.9554,
-   "bw": 0.4071,
+   "asof": "2026-12-22",
+   "close": 632.87,
+   "sma20": 585.49,
+   "sd20": 59.537,
+   "upper": 704.564,
+   "lower": 466.415,
+   "sma50": 659.009,
+   "sma50_10ago": 745.937,
+   "pctb": 0.699,
+   "bw": 0.4068,
    "squeeze": false,
-   "bw_min60": 0.1875,
+   "bw_min60": 0.1953,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 7,
+   "td_sell": 8,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 2.5,
-    "flow20_norm": 0.596,
-    "slope5_musd": -4.7,
-    "vol20": 4194777.0
+    "flow20_musd": -10.6,
+    "flow20_norm": -2.594,
+    "slope5_musd": -0.9,
+    "vol20": 4086290.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 49.56,
+    "chg20_pct": 16.26,
     "max20_close": 699.42
    },
    "paths": {
@@ -645,7 +645,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=0.596"
+      "v": "now=-2.594"
      }
     ],
     "cycle": [
@@ -657,7 +657,7 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.96 sq=False"
+      "v": "%B=0.70 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
@@ -667,7 +667,7 @@
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=0.596,20日漲跌=49.6%"
+      "v": "flow20=-2.594,20日漲跌=16.3%"
      }
     ],
     "disaster": [
@@ -684,12 +684,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=688.78 下軌=462.79"
+      "v": "C=632.87 下軌=466.42"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": false,
-      "v": "-4.7$M"
+      "v": "-0.9$M"
      }
     ]
    },
@@ -697,16 +697,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=7,%B=0.96"
+     "v": "maxTD賣=8,%B=0.70"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=688.78,max20×0.99=692.43,flow20=0.596"
+     "v": "C=632.87,max20×0.99=692.43,flow20=-2.594"
     }
    },
    "swing_top": {
-    "ext_pct": 3.38,
+    "ext_pct": -3.97,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-10-13",
@@ -720,6 +720,154 @@
    },
    "earnings": {
     "date": "2027-02-02",
+    "days_cal": 42,
+    "veto": false
+   },
+   "atm_flag": false,
+   "vetoed": false,
+   "veto_reason": "",
+   "path_pass": {
+    "trend": false,
+    "cycle": false,
+    "disaster": false
+   },
+   "path_raw_pass": {
+    "trend": false,
+    "cycle": false,
+    "disaster": false
+   },
+   "exit_on": false,
+   "stale": false,
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 466 附近",
+   "earnings_src": "yahoo"
+  },
+  "COHR": {
+   "insufficient": false,
+   "bars_n": 1250,
+   "asof": "2026-12-22",
+   "close": 248.63,
+   "sma20": 249.055,
+   "sd20": 25.102,
+   "upper": 299.26,
+   "lower": 198.85,
+   "sma50": 232.311,
+   "sma50_10ago": 242.988,
+   "pctb": 0.4958,
+   "bw": 0.4032,
+   "squeeze": false,
+   "bw_min60": 0.2155,
+   "regime": "cycle",
+   "td_buy": 1,
+   "td_sell": 0,
+   "flow": {
+    "cov20": 20,
+    "ok": true,
+    "flow20_musd": 34.5,
+    "flow20_norm": 4.4281,
+    "slope5_musd": -14.7,
+    "vol20": 7791234.0
+   },
+   "div": {
+    "accum": false,
+    "dist": false,
+    "chg20_pct": 15.21,
+    "max20_close": 293.34
+   },
+   "paths": {
+    "trend": [
+     {
+      "k": "regime=趨勢",
+      "ok": false,
+      "v": "cycle"
+     },
+     {
+      "k": "近10日 TD買計數≥6",
+      "ok": false,
+      "v": "max=4"
+     },
+     {
+      "k": "近10日 %B≤0.35或squeeze",
+      "ok": false,
+      "v": "min%B=0.50"
+     },
+     {
+      "k": "近10日 flow20>0",
+      "ok": true,
+      "v": "now=4.4281"
+     }
+    ],
+    "cycle": [
+     {
+      "k": "regime=循環",
+      "ok": true,
+      "v": "cycle"
+     },
+     {
+      "k": "當日 %B≤0.2或squeeze",
+      "ok": false,
+      "v": "%B=0.50 sq=False"
+     },
+     {
+      "k": "近5日 TD買計數曾達9",
+      "ok": false,
+      "v": "max=1"
+     },
+     {
+      "k": "當日吸籌背離",
+      "ok": false,
+      "v": "flow20=4.4281,20日漲跌=15.2%"
+     }
+    ],
+    "disaster": [
+     {
+      "k": "近10日 TD買計數曾達9",
+      "ok": false,
+      "v": "max=4"
+     },
+     {
+      "k": "近10日 曾收盤跌破下軌",
+      "ok": false,
+      "v": ""
+     },
+     {
+      "k": "當日收盤回到下軌之上",
+      "ok": true,
+      "v": "C=248.63 下軌=198.85"
+     },
+     {
+      "k": "五日斜率>0(近5日⑦淨額)",
+      "ok": false,
+      "v": "-14.7$M"
+     }
+    ]
+   },
+   "exit": {
+    "a": {
+     "k": "近3日TD賣曾達9 且 當日%B>0.8",
+     "ok": false,
+     "v": "maxTD賣=7,%B=0.50"
+    },
+    "b": {
+     "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
+     "ok": false,
+     "v": "C=248.63,max20×0.99=290.41,flow20=4.4281"
+    }
+   },
+   "swing_top": {
+    "ext_pct": 7.02,
+    "watch": false,
+    "confirm_level": null,
+    "last_confirm_d": "2026-12-22",
+    "last_confirm_peak_d": "2026-12-18",
+    "last_confirm_peak_c": 293.34,
+    "confirm_60d": [
+     "2026-12-22"
+    ],
+    "today": true,
+    "recent5": true
+   },
+   "earnings": {
+    "date": "2027-02-03",
     "days_cal": 43,
     "veto": false
    },
@@ -738,185 +886,39 @@
    },
    "exit_on": false,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 463 附近",
-   "earnings_src": "yahoo"
-  },
-  "COHR": {
-   "insufficient": false,
-   "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 284.54,
-   "sma20": 247.414,
-   "sd20": 26.128,
-   "upper": 299.671,
-   "lower": 195.157,
-   "sma50": 233.099,
-   "sma50_10ago": 244.027,
-   "pctb": 0.8552,
-   "bw": 0.4224,
-   "squeeze": false,
-   "bw_min60": 0.2155,
-   "regime": "cycle",
-   "td_buy": 0,
-   "td_sell": 7,
-   "flow": {
-    "cov20": 20,
-    "ok": true,
-    "flow20_musd": 53.5,
-    "flow20_norm": 6.9284,
-    "slope5_musd": -31.4,
-    "vol20": 7721819.0
-   },
-   "div": {
-    "accum": false,
-    "dist": false,
-    "chg20_pct": 51.98,
-    "max20_close": 293.34
-   },
-   "paths": {
-    "trend": [
-     {
-      "k": "regime=趨勢",
-      "ok": false,
-      "v": "cycle"
-     },
-     {
-      "k": "近10日 TD買計數≥6",
-      "ok": false,
-      "v": "max=4"
-     },
-     {
-      "k": "近10日 %B≤0.35或squeeze",
-      "ok": false,
-      "v": "min%B=0.55"
-     },
-     {
-      "k": "近10日 flow20>0",
-      "ok": true,
-      "v": "now=6.9284"
-     }
-    ],
-    "cycle": [
-     {
-      "k": "regime=循環",
-      "ok": true,
-      "v": "cycle"
-     },
-     {
-      "k": "當日 %B≤0.2或squeeze",
-      "ok": false,
-      "v": "%B=0.86 sq=False"
-     },
-     {
-      "k": "近5日 TD買計數曾達9",
-      "ok": false,
-      "v": "max=0"
-     },
-     {
-      "k": "當日吸籌背離",
-      "ok": false,
-      "v": "flow20=6.9284,20日漲跌=52.0%"
-     }
-    ],
-    "disaster": [
-     {
-      "k": "近10日 TD買計數曾達9",
-      "ok": false,
-      "v": "max=4"
-     },
-     {
-      "k": "近10日 曾收盤跌破下軌",
-      "ok": false,
-      "v": ""
-     },
-     {
-      "k": "當日收盤回到下軌之上",
-      "ok": true,
-      "v": "C=284.54 下軌=195.16"
-     },
-     {
-      "k": "五日斜率>0(近5日⑦淨額)",
-      "ok": false,
-      "v": "-31.4$M"
-     }
-    ]
-   },
-   "exit": {
-    "a": {
-     "k": "近3日TD賣曾達9 且 當日%B>0.8",
-     "ok": false,
-     "v": "maxTD賣=7,%B=0.86"
-    },
-    "b": {
-     "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
-     "ok": false,
-     "v": "C=284.54,max20×0.99=290.41,flow20=6.9284"
-    }
-   },
-   "swing_top": {
-    "ext_pct": 22.07,
-    "watch": true,
-    "confirm_level": 247.414,
-    "last_confirm_d": "2026-05-29",
-    "last_confirm_peak_d": "2026-05-28",
-    "last_confirm_peak_c": 376.95,
-    "confirm_60d": [],
-    "today": false,
-    "recent5": false
-   },
-   "earnings": {
-    "date": "2027-02-03",
-    "days_cal": 44,
-    "veto": false
-   },
-   "atm_flag": false,
-   "vetoed": false,
-   "veto_reason": "",
-   "path_pass": {
-    "trend": false,
-    "cycle": false,
-    "disaster": false
-   },
-   "path_raw_pass": {
-    "trend": false,
-    "cycle": false,
-    "disaster": false
-   },
-   "exit_on": false,
-   "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 22%,若收破中軌 247.41 即確認波段頂;災後路徑觀察價位=下軌 195 附近",
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;出:波段頂確認(2026-12-22 收破中軌;波段高點 2026-12-18 收 293.34);災後路徑觀察價位=下軌 199 附近",
    "earnings_src": "yahoo"
   },
   "AAOI": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 34.4,
-   "sma20": 37.45,
-   "sd20": 3.592,
-   "upper": 44.634,
-   "lower": 30.267,
-   "sma50": 53.71,
-   "sma50_10ago": 68.966,
-   "pctb": 0.2877,
-   "bw": 0.3836,
+   "asof": "2026-12-22",
+   "close": 31.65,
+   "sma20": 37.098,
+   "sd20": 3.792,
+   "upper": 44.682,
+   "lower": 29.513,
+   "sma50": 52.33,
+   "sma50_10ago": 67.734,
+   "pctb": 0.1409,
+   "bw": 0.4089,
    "squeeze": false,
    "bw_min60": 0.1729,
    "regime": "cycle",
-   "td_buy": 0,
-   "td_sell": 3,
+   "td_buy": 1,
+   "td_sell": 0,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": -34.8,
-    "flow20_norm": -3.3988,
-    "slope5_musd": 29.8,
-    "vol20": 10238955.0
+    "flow20_musd": -37.7,
+    "flow20_norm": -3.7557,
+    "slope5_musd": 42.4,
+    "vol20": 10038193.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 4.46,
+    "chg20_pct": -18.22,
     "max20_close": 43.8
    },
    "paths": {
@@ -939,7 +941,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": false,
-      "v": "now=-3.3988"
+      "v": "now=-3.7557"
      }
     ],
     "cycle": [
@@ -950,8 +952,8 @@
      },
      {
       "k": "當日 %B≤0.2或squeeze",
-      "ok": false,
-      "v": "%B=0.29 sq=False"
+      "ok": true,
+      "v": "%B=0.14 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
@@ -961,7 +963,7 @@
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=-3.3988,20日漲跌=4.5%"
+      "v": "flow20=-3.7557,20日漲跌=-18.2%"
      }
     ],
     "disaster": [
@@ -978,12 +980,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=34.40 下軌=30.27"
+      "v": "C=31.65 下軌=29.51"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": true,
-      "v": "29.8$M"
+      "v": "42.4$M"
      }
     ]
    },
@@ -991,16 +993,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=3,%B=0.29"
+     "v": "maxTD賣=3,%B=0.14"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=34.40,max20×0.99=43.36,flow20=-3.3988"
+     "v": "C=31.65,max20×0.99=43.36,flow20=-3.7557"
     }
    },
    "swing_top": {
-    "ext_pct": -35.95,
+    "ext_pct": -39.52,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-10-12",
@@ -1014,7 +1016,7 @@
    },
    "earnings": {
     "date": "2027-02-25",
-    "days_cal": 66,
+    "days_cal": 65,
     "veto": false
    },
    "atm_flag": false,
@@ -1038,34 +1040,34 @@
   "NVDA": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 141.468,
-   "sma20": 140.114,
-   "sd20": 12.829,
-   "upper": 165.772,
-   "lower": 114.456,
-   "sma50": 172.167,
-   "sma50_10ago": 192.538,
-   "pctb": 0.5264,
-   "bw": 0.3662,
+   "asof": "2026-12-22",
+   "close": 134.93,
+   "sma20": 138.62,
+   "sd20": 11.543,
+   "upper": 161.707,
+   "lower": 115.533,
+   "sma50": 170.346,
+   "sma50_10ago": 190.565,
+   "pctb": 0.4201,
+   "bw": 0.3331,
    "squeeze": false,
    "bw_min60": 0.0927,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 3,
+   "td_sell": 4,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": -4294.1,
-    "flow20_norm": -13.6931,
-    "slope5_musd": -600.1,
-    "vol20": 313596489.0
+    "flow20_musd": -4848.3,
+    "flow20_norm": -17.0289,
+    "slope5_musd": -205.1,
+    "vol20": 284709895.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 12.88,
-    "max20_close": 164.787
+    "chg20_pct": -18.12,
+    "max20_close": 156.42
    },
    "paths": {
     "trend": [
@@ -1087,7 +1089,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": false,
-      "v": "now=-13.6931"
+      "v": "now=-17.0289"
      }
     ],
     "cycle": [
@@ -1099,7 +1101,7 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.53 sq=False"
+      "v": "%B=0.42 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
@@ -1109,7 +1111,7 @@
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=-13.6931,20日漲跌=12.9%"
+      "v": "flow20=-17.0289,20日漲跌=-18.1%"
      }
     ],
     "disaster": [
@@ -1126,12 +1128,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=141.47 下軌=114.46"
+      "v": "C=134.93 下軌=115.53"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": false,
-      "v": "-600.1$M"
+      "v": "-205.1$M"
      }
     ]
    },
@@ -1139,16 +1141,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=3,%B=0.53"
+     "v": "maxTD賣=4,%B=0.42"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=141.47,max20×0.99=163.14,flow20=-13.6931"
+     "v": "C=134.93,max20×0.99=154.86,flow20=-17.0289"
     }
    },
    "swing_top": {
-    "ext_pct": -17.83,
+    "ext_pct": -20.79,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-05-05",
@@ -1160,7 +1162,7 @@
    },
    "earnings": {
     "date": "2027-02-24",
-    "days_cal": 65,
+    "days_cal": 64,
     "veto": false
    },
    "atm_flag": false,
@@ -1178,47 +1180,47 @@
    },
    "exit_on": false,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 114 附近",
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 116 附近",
    "earnings_src": "yahoo"
   },
   "AVGO": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 399.79,
-   "sma20": 336.733,
-   "sd20": 29.162,
-   "upper": 395.057,
-   "lower": 278.409,
-   "sma50": 334.937,
-   "sma50_10ago": 335.933,
-   "pctb": 1.0406,
-   "bw": 0.3464,
+   "asof": "2026-12-22",
+   "close": 388.94,
+   "sma20": 340.531,
+   "sd20": 30.725,
+   "upper": 401.982,
+   "lower": 279.08,
+   "sma50": 335.634,
+   "sma50_10ago": 335.184,
+   "pctb": 0.8939,
+   "bw": 0.3609,
    "squeeze": false,
    "bw_min60": 0.093,
-   "regime": "cycle",
+   "regime": "trend",
    "td_buy": 0,
-   "td_sell": 8,
+   "td_sell": 9,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 512.3,
-    "flow20_norm": 14.0883,
-    "slope5_musd": 316.2,
-    "vol20": 36363397.0
+    "flow20_musd": 535.7,
+    "flow20_norm": 15.0494,
+    "slope5_musd": 369.1,
+    "vol20": 35596217.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 31.57,
+    "chg20_pct": 24.27,
     "max20_close": 399.79
    },
    "paths": {
     "trend": [
      {
       "k": "regime=趨勢",
-      "ok": false,
-      "v": "cycle"
+      "ok": true,
+      "v": "trend"
      },
      {
       "k": "近10日 TD買計數≥6",
@@ -1228,24 +1230,24 @@
      {
       "k": "近10日 %B≤0.35或squeeze",
       "ok": true,
-      "v": "min%B=0.27"
+      "v": "min%B=0.34"
      },
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=14.0883"
+      "v": "now=15.0494"
      }
     ],
     "cycle": [
      {
       "k": "regime=循環",
-      "ok": true,
-      "v": "cycle"
+      "ok": false,
+      "v": "trend"
      },
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=1.04 sq=False"
+      "v": "%B=0.89 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
@@ -1255,7 +1257,7 @@
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=14.0883,20日漲跌=31.6%"
+      "v": "flow20=15.0494,20日漲跌=24.3%"
      }
     ],
     "disaster": [
@@ -1272,31 +1274,31 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=399.79 下軌=278.41"
+      "v": "C=388.94 下軌=279.08"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": true,
-      "v": "316.2$M"
+      "v": "369.1$M"
      }
     ]
    },
    "exit": {
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
-     "ok": false,
-     "v": "maxTD賣=8,%B=1.04"
+     "ok": true,
+     "v": "maxTD賣=9,%B=0.89"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=399.79,max20×0.99=395.79,flow20=14.0883"
+     "v": "C=388.94,max20×0.99=395.79,flow20=15.0494"
     }
    },
    "swing_top": {
-    "ext_pct": 19.36,
+    "ext_pct": 15.88,
     "watch": true,
-    "confirm_level": 336.733,
+    "confirm_level": 340.531,
     "last_confirm_d": "2026-05-19",
     "last_confirm_peak_d": "2026-05-14",
     "last_confirm_peak_c": 437.49,
@@ -1306,7 +1308,7 @@
    },
    "earnings": {
     "date": "2027-03-03",
-    "days_cal": 72,
+    "days_cal": 71,
     "veto": false
    },
    "atm_flag": false,
@@ -1322,41 +1324,41 @@
     "cycle": false,
     "disaster": false
    },
-   "exit_on": false,
+   "exit_on": true,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 19%,若收破中軌 336.73 即確認波段頂;災後路徑觀察價位=下軌 278 附近",
+   "conclusion": "趨勢 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 16%,若收破中軌 340.53 即確認波段頂;手冊出貨證據亮(參考)",
    "earnings_src": "yahoo"
   },
   "SMH": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 465.93,
-   "sma20": 439.661,
-   "sd20": 20.363,
-   "upper": 480.387,
-   "lower": 398.936,
-   "sma50": 483.737,
-   "sma50_10ago": 519.729,
-   "pctb": 0.8225,
-   "bw": 0.1853,
+   "asof": "2026-12-22",
+   "close": 443.97,
+   "sma20": 438.912,
+   "sd20": 19.909,
+   "upper": 478.73,
+   "lower": 399.093,
+   "sma50": 480.827,
+   "sma50_10ago": 516.196,
+   "pctb": 0.5635,
+   "bw": 0.1814,
    "squeeze": false,
    "bw_min60": 0.1326,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 4,
+   "td_sell": 5,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": -78.0,
-    "flow20_norm": -7.3433,
-    "slope5_musd": -206.0,
-    "vol20": 10621935.0
+    "flow20_musd": -171.3,
+    "flow20_norm": -16.8964,
+    "slope5_musd": -233.4,
+    "vol20": 10138277.0
    },
    "div": {
     "accum": false,
-    "dist": true,
-    "chg20_pct": 16.77,
+    "dist": false,
+    "chg20_pct": -3.27,
     "max20_close": 469.368
    },
    "paths": {
@@ -1379,7 +1381,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=-7.3433"
+      "v": "now=-16.8964"
      }
     ],
     "cycle": [
@@ -1391,17 +1393,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.82 sq=False"
+      "v": "%B=0.56 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=2"
+      "v": "max=0"
      },
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=-7.3433,20日漲跌=16.8%"
+      "v": "flow20=-16.8964,20日漲跌=-3.3%"
      }
     ],
     "disaster": [
@@ -1418,12 +1420,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=465.93 下軌=398.94"
+      "v": "C=443.97 下軌=399.09"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": false,
-      "v": "-206.0$M"
+      "v": "-233.4$M"
      }
     ]
    },
@@ -1431,16 +1433,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=4,%B=0.82"
+     "v": "maxTD賣=5,%B=0.56"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
-     "ok": true,
-     "v": "C=465.93,max20×0.99=464.67,flow20=-7.3433"
+     "ok": false,
+     "v": "C=443.97,max20×0.99=464.67,flow20=-16.8964"
     }
    },
    "swing_top": {
-    "ext_pct": -3.68,
+    "ext_pct": -7.67,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-06-05",
@@ -1468,41 +1470,41 @@
     "cycle": false,
     "disaster": false
    },
-   "exit_on": true,
+   "exit_on": false,
    "stale": false,
-   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;手冊出貨證據亮(參考);災後路徑觀察價位=下軌 399 附近",
+   "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 399 附近",
    "earnings_src": "無"
   },
   "SOXX": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 147.52,
-   "sma20": 136.855,
-   "sd20": 7.174,
-   "upper": 151.204,
-   "lower": 122.506,
-   "sma50": 148.49,
-   "sma50_10ago": 159.389,
-   "pctb": 0.8716,
-   "bw": 0.2097,
+   "asof": "2026-12-22",
+   "close": 140.61,
+   "sma20": 136.885,
+   "sd20": 7.189,
+   "upper": 151.263,
+   "lower": 122.507,
+   "sma50": 147.675,
+   "sma50_10ago": 158.271,
+   "pctb": 0.6295,
+   "bw": 0.2101,
    "squeeze": false,
    "bw_min60": 0.1453,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 4,
+   "td_sell": 5,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 1134.8,
-    "flow20_norm": 27.1215,
-    "slope5_musd": 64.0,
-    "vol20": 41841419.0
+    "flow20_musd": 670.1,
+    "flow20_norm": 16.4721,
+    "slope5_musd": -135.9,
+    "vol20": 40680790.0
    },
    "div": {
-    "accum": false,
+    "accum": true,
     "dist": false,
-    "chg20_pct": 19.73,
+    "chg20_pct": 0.43,
     "max20_close": 148.78
    },
    "paths": {
@@ -1525,7 +1527,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=27.1215"
+      "v": "now=16.4721"
      }
     ],
     "cycle": [
@@ -1537,17 +1539,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.87 sq=False"
+      "v": "%B=0.63 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=2"
+      "v": "max=0"
      },
      {
       "k": "當日吸籌背離",
-      "ok": false,
-      "v": "flow20=27.1215,20日漲跌=19.7%"
+      "ok": true,
+      "v": "flow20=16.4721,20日漲跌=0.4%"
      }
     ],
     "disaster": [
@@ -1564,12 +1566,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=147.52 下軌=122.51"
+      "v": "C=140.61 下軌=122.51"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
-      "ok": true,
-      "v": "64.0$M"
+      "ok": false,
+      "v": "-135.9$M"
      }
     ]
    },
@@ -1577,16 +1579,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=4,%B=0.87"
+     "v": "maxTD賣=5,%B=0.63"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=147.52,max20×0.99=147.29,flow20=27.1215"
+     "v": "C=140.61,max20×0.99=147.29,flow20=16.4721"
     }
    },
    "swing_top": {
-    "ext_pct": -0.65,
+    "ext_pct": -4.78,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": "2026-06-10",
@@ -1622,33 +1624,33 @@
   "SPY": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 731.48,
-   "sma20": 718.066,
-   "sd20": 14.595,
-   "upper": 747.256,
-   "lower": 688.876,
-   "sma50": 738.744,
-   "sma50_10ago": 750.443,
-   "pctb": 0.7298,
-   "bw": 0.0813,
+   "asof": "2026-12-22",
+   "close": 728.7,
+   "sma20": 718.504,
+   "sd20": 14.775,
+   "upper": 748.054,
+   "lower": 688.954,
+   "sma50": 737.806,
+   "sma50_10ago": 749.621,
+   "pctb": 0.6725,
+   "bw": 0.0823,
    "squeeze": false,
    "bw_min60": 0.0279,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 3,
+   "td_sell": 4,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 2167.6,
-    "flow20_norm": 37.2774,
-    "slope5_musd": 642.1,
-    "vol20": 58147787.0
+    "flow20_musd": 1717.7,
+    "flow20_norm": 30.742,
+    "slope5_musd": 457.5,
+    "vol20": 55874785.0
    },
    "div": {
-    "accum": false,
+    "accum": true,
     "dist": false,
-    "chg20_pct": 6.39,
+    "chg20_pct": 1.22,
     "max20_close": 736.778
    },
    "paths": {
@@ -1671,7 +1673,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=37.2774"
+      "v": "now=30.742"
      }
     ],
     "cycle": [
@@ -1683,7 +1685,7 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.73 sq=False"
+      "v": "%B=0.67 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
@@ -1692,8 +1694,8 @@
      },
      {
       "k": "當日吸籌背離",
-      "ok": false,
-      "v": "flow20=37.2774,20日漲跌=6.4%"
+      "ok": true,
+      "v": "flow20=30.742,20日漲跌=1.2%"
      }
     ],
     "disaster": [
@@ -1710,12 +1712,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=731.48 下軌=688.88"
+      "v": "C=728.70 下軌=688.95"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": true,
-      "v": "642.1$M"
+      "v": "457.5$M"
      }
     ]
    },
@@ -1723,16 +1725,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=3,%B=0.73"
+     "v": "maxTD賣=4,%B=0.67"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=731.48,max20×0.99=729.41,flow20=37.2774"
+     "v": "C=728.70,max20×0.99=729.41,flow20=30.742"
     }
    },
    "swing_top": {
-    "ext_pct": -0.98,
+    "ext_pct": -1.23,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": null,
@@ -1768,33 +1770,33 @@
   "QQQ": {
    "insufficient": false,
    "bars_n": 1250,
-   "asof": "2026-12-21",
-   "close": 677.99,
-   "sma20": 650.74,
-   "sd20": 15.703,
-   "upper": 682.147,
-   "lower": 619.334,
-   "sma50": 675.512,
-   "sma50_10ago": 695.077,
-   "pctb": 0.9338,
-   "bw": 0.0965,
+   "asof": "2026-12-22",
+   "close": 669.19,
+   "sma20": 651.705,
+   "sd20": 16.206,
+   "upper": 684.118,
+   "lower": 619.293,
+   "sma50": 674.001,
+   "sma50_10ago": 693.344,
+   "pctb": 0.7697,
+   "bw": 0.0995,
    "squeeze": false,
    "bw_min60": 0.0516,
    "regime": "cycle",
    "td_buy": 0,
-   "td_sell": 4,
+   "td_sell": 5,
    "flow": {
     "cov20": 20,
     "ok": true,
-    "flow20_musd": 578.8,
-    "flow20_norm": 11.3324,
-    "slope5_musd": -486.4,
-    "vol20": 51074689.0
+    "flow20_musd": -100.4,
+    "flow20_norm": -2.0612,
+    "slope5_musd": -383.4,
+    "vol20": 48709702.0
    },
    "div": {
     "accum": false,
     "dist": false,
-    "chg20_pct": 11.62,
+    "chg20_pct": 2.97,
     "max20_close": 677.99
    },
    "paths": {
@@ -1817,7 +1819,7 @@
      {
       "k": "近10日 flow20>0",
       "ok": true,
-      "v": "now=11.3324"
+      "v": "now=-2.0612"
      }
     ],
     "cycle": [
@@ -1829,17 +1831,17 @@
      {
       "k": "當日 %B≤0.2或squeeze",
       "ok": false,
-      "v": "%B=0.93 sq=False"
+      "v": "%B=0.77 sq=False"
      },
      {
       "k": "近5日 TD買計數曾達9",
       "ok": false,
-      "v": "max=8"
+      "v": "max=0"
      },
      {
       "k": "當日吸籌背離",
       "ok": false,
-      "v": "flow20=11.3324,20日漲跌=11.6%"
+      "v": "flow20=-2.0612,20日漲跌=3.0%"
      }
     ],
     "disaster": [
@@ -1856,12 +1858,12 @@
      {
       "k": "當日收盤回到下軌之上",
       "ok": true,
-      "v": "C=677.99 下軌=619.33"
+      "v": "C=669.19 下軌=619.29"
      },
      {
       "k": "五日斜率>0(近5日⑦淨額)",
       "ok": false,
-      "v": "-486.4$M"
+      "v": "-383.4$M"
      }
     ]
    },
@@ -1869,16 +1871,16 @@
     "a": {
      "k": "近3日TD賣曾達9 且 當日%B>0.8",
      "ok": false,
-     "v": "maxTD賣=4,%B=0.93"
+     "v": "maxTD賣=5,%B=0.77"
     },
     "b": {
      "k": "出貨背離(收盤≥近20日最高收盤×0.99 且 flow20≤0)",
      "ok": false,
-     "v": "C=677.99,max20×0.99=671.21,flow20=11.3324"
+     "v": "C=669.19,max20×0.99=671.21,flow20=-2.0612"
     }
    },
    "swing_top": {
-    "ext_pct": 0.37,
+    "ext_pct": -0.71,
     "watch": false,
     "confirm_level": null,
     "last_confirm_d": null,
@@ -1922,7 +1924,7 @@
   {
    "source": "judge MU",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 601 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 603 附近"
   },
   {
    "source": "judge SNDK",
@@ -1932,22 +1934,22 @@
   {
    "source": "judge WDC",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 12%,若收破中軌 318.15 即確認波段頂;災後路徑觀察價位=下軌 261 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 8%,若收破中軌 320.87 即確認波段頂;災後路徑觀察價位=下軌 263 附近"
   },
   {
    "source": "judge MRVL",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 127 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 128 附近"
   },
   {
    "source": "judge LITE",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 463 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 466 附近"
   },
   {
    "source": "judge COHR",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 22%,若收破中軌 247.41 即確認波段頂;災後路徑觀察價位=下軌 195 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;出:波段頂確認(2026-12-22 收破中軌;波段高點 2026-12-18 收 293.34);災後路徑觀察價位=下軌 199 附近"
   },
   {
    "source": "judge AAOI",
@@ -1957,17 +1959,17 @@
   {
    "source": "judge NVDA",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 114 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 116 附近"
   },
   {
    "source": "judge AVGO",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 19%,若收破中軌 336.73 即確認波段頂;災後路徑觀察價位=下軌 278 附近"
+   "note": "趨勢 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 16%,若收破中軌 340.53 即確認波段頂;手冊出貨證據亮(參考)"
   },
   {
    "source": "judge SMH",
    "ok": true,
-   "note": "循環 regime;三條路徑皆不成立,空手觀望;手冊出貨證據亮(參考);災後路徑觀察價位=下軌 399 附近"
+   "note": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 399 附近"
   },
   {
    "source": "judge SOXX",
