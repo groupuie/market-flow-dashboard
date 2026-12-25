@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-24 02:51:21",
+ "updated_utc": "2026-12-25 02:41:47",
  "spec": "手冊 v0.2 技術判斷(確定性規則引擎)",
- "latest_session": "2026-12-23",
+ "latest_session": "2026-12-24",
  "symbols": {
   "MU": {
    "insufficient": false,
@@ -147,7 +147,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 618 附近",
    "earnings_src": "yahoo"
   },
@@ -295,7 +295,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 77 附近",
    "earnings_src": "yahoo"
   },
@@ -441,7 +441,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 11%,若收破中軌 325.31 即確認波段頂;災後路徑觀察價位=下軌 269 附近",
    "earnings_src": "yahoo"
   },
@@ -589,7 +589,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 131 附近",
    "earnings_src": "yahoo"
   },
@@ -737,7 +737,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 481 附近",
    "earnings_src": "yahoo"
   },
@@ -885,7 +885,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;出:波段頂確認(2026-12-22 收破中軌;波段高點 2026-12-18 收 293.34);災後路徑觀察價位=下軌 208 附近",
    "earnings_src": "yahoo"
   },
@@ -1033,7 +1033,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 29 附近",
    "earnings_src": "yahoo"
   },
@@ -1179,7 +1179,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 116 附近",
    "earnings_src": "yahoo"
   },
@@ -1325,7 +1325,7 @@
     "disaster": false
    },
    "exit_on": true,
-   "stale": false,
+   "stale": true,
    "conclusion": "趨勢 regime;三條路徑皆不成立,空手觀望;高檔:高於50日線 19%,若收破中軌 345.49 即確認波段頂;手冊出貨證據亮(參考)",
    "earnings_src": "yahoo"
   },
@@ -1471,7 +1471,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 401 附近",
    "earnings_src": "無"
   },
@@ -1617,7 +1617,7 @@
     "disaster": false
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;災後路徑觀察價位=下軌 124 附近",
    "earnings_src": "無"
   },
@@ -1763,7 +1763,7 @@
     "disaster": true
    },
    "exit_on": false,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;災後路徑 成立",
    "earnings_src": "無"
   },
@@ -1909,7 +1909,7 @@
     "disaster": false
    },
    "exit_on": true,
-   "stale": false,
+   "stale": true,
    "conclusion": "循環 regime;三條路徑皆不成立,空手觀望;手冊出貨證據亮(參考);災後路徑觀察價位=下軌 620 附近",
    "earnings_src": "無"
   }
