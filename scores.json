@@ -1,5 +1,5 @@
 {
- "gen_utc": "2026-12-25T00:14:41Z",
+ "gen_utc": "2026-12-25T05:14:03Z",
  "data_asof": "2026-12-24",
  "protocol": "v2",
  "status": "MATURING",
@@ -78660,7 +78660,7 @@
    "status": "open",
    "entry": "2026-12-15",
    "elapsed_sessions": 8,
-   "unreal": -0.026887637976036993
+   "unreal": -0.022148908670907574
   },
   "2026-12-14:SNOW": {
    "id": "2026-12-14:SNOW",
@@ -82664,7 +82664,7 @@
    "status": "open",
    "entry": "2026-12-21",
    "elapsed_sessions": 4,
-   "unreal": -0.04623351004808285
+   "unreal": -0.04158975184905289
   },
   "2026-12-18:RTX": {
    "id": "2026-12-18:RTX",
@@ -82990,7 +82990,7 @@
    "status": "open",
    "entry": "2026-12-24",
    "elapsed_sessions": 1,
-   "unreal": 0.008016287059422256
+   "unreal": 0.00788804071246818
   },
   "2026-12-24:CDNS": {
    "id": "2026-12-24:CDNS",
@@ -83007,6 +83007,7 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
    "entry": null,
@@ -83028,6 +83029,7 @@
    "late": false,
    "late_verified": true,
    "panic_sc": null,
+   "panic_sc_filled_after": 0,
    "sig_ok": true,
    "status": "open",
    "entry": null,
