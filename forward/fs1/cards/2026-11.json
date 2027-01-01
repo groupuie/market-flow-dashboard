@@ -1,0 +1,582 @@
+{
+ "schema": "fs1-card-v1",
+ "decision_month": "2026-11",
+ "cutoff_utc": "2026-12-01T00:42:34Z",
+ "packet_sha256": "fe30f77d57785def2a54931aede056715e69061cbfb3dcb7746c596c3115d0f6",
+ "prev_card_sha256": "6da914b96227b15e93462e54a92ab980620556ee111e59ec2cbf120cd3c4eeea",
+ "model": "claude-opus-5-5",
+ "regime_view": "景氣仍是「過熱型緊縮」:Fed 9 月升息後 10 月暫停,10 月核心 CPI 月增 0.3%、PCE 預估 3.8%/3.2%,市場定價 12 月與 1 月各升一碼,10 年期殖利率在 4.9–5.15%,30 年房貸逾 7.3%,建商信心 14 年新低。民主黨期中大勝帶來資料中心監管疑慮,11 月初科技單週重挫、資金短暫轉向防禦後反彈;Brent 從 100 美元以上回落到 90–96 美元,但荷莫茲攻擊持續。CMS 稽核外推規則重擊管理式醫療。策略師普遍看多 2027(目標 8200–8700)但盈餘成長放緩。未來 3 個月:利率與油價維持高檔,利率敏感與房市相關板塊承壓,能源、製藥、必需與避險資產相對占優。",
+ "ranking": [
+  "Oil",
+  "Drugs",
+  "Smoke",
+  "Gold",
+  "Insur",
+  "Soda",
+  "Mines",
+  "Banks",
+  "Telcm",
+  "Food",
+  "Hshld",
+  "Guns",
+  "Chips",
+  "Util",
+  "Softw",
+  "Coal",
+  "Agric",
+  "Beer",
+  "Aero",
+  "LabEq",
+  "Hlth",
+  "Fin",
+  "MedEq",
+  "Hardw",
+  "ElcEq",
+  "Ships",
+  "Whlsl",
+  "Chems",
+  "Mach",
+  "BusSv",
+  "PerSv",
+  "Other",
+  "Rtail",
+  "Boxes",
+  "Paper",
+  "Books",
+  "Steel",
+  "Rubbr",
+  "FabPr",
+  "Txtls",
+  "Toys",
+  "Trans",
+  "Fun",
+  "Meals",
+  "Clths",
+  "Autos",
+  "RlEst",
+  "BldMt",
+  "Cnstr"
+ ],
+ "exp_excess_3m_pct": {
+  "Oil": 3.5,
+  "Drugs": 3.32,
+  "Smoke": 3.15,
+  "Gold": 2.97,
+  "Insur": 2.79,
+  "Soda": 2.61,
+  "Mines": 2.44,
+  "Banks": 2.26,
+  "Telcm": 2.08,
+  "Food": 1.91,
+  "Hshld": 1.73,
+  "Guns": 1.55,
+  "Chips": 1.38,
+  "Util": 1.2,
+  "Softw": 1.02,
+  "Coal": 0.84,
+  "Agric": 0.67,
+  "Beer": 0.49,
+  "Aero": 0.31,
+  "LabEq": 0.14,
+  "Hlth": -0.04,
+  "Fin": -0.22,
+  "MedEq": -0.4,
+  "Hardw": -0.57,
+  "ElcEq": -0.75,
+  "Ships": -0.93,
+  "Whlsl": -1.1,
+  "Chems": -1.28,
+  "Mach": -1.46,
+  "BusSv": -1.64,
+  "PerSv": -1.81,
+  "Other": -1.99,
+  "Rtail": -2.17,
+  "Boxes": -2.34,
+  "Paper": -2.52,
+  "Books": -2.7,
+  "Steel": -2.88,
+  "Rubbr": -3.05,
+  "FabPr": -3.23,
+  "Txtls": -3.41,
+  "Toys": -3.58,
+  "Trans": -3.76,
+  "Fun": -3.94,
+  "Meals": -4.11,
+  "Clths": -4.29,
+  "Autos": -4.47,
+  "RlEst": -4.65,
+  "BldMt": -4.82,
+  "Cnstr": -5.0
+ },
+ "weights": {
+  "Oil": 0.14,
+  "Drugs": 0.13,
+  "Insur": 0.1,
+  "Smoke": 0.09,
+  "Gold": 0.08,
+  "Soda": 0.07,
+  "Banks": 0.06,
+  "Telcm": 0.06,
+  "Mines": 0.04,
+  "Food": 0.04,
+  "Hshld": 0.04,
+  "CASH": 0.15
+ },
+ "calls": [
+  {
+   "industry": "Oil",
+   "side": "over",
+   "p_beat_market_3m": 0.58,
+   "horizon_months": 3,
+   "thesis": "荷莫茲攻擊未停、OPEC+ 增產有限,Brent 守 90 美元以上;能源本益比低、現金流高,且是升息環境下少數盈餘上修的板塊。",
+   "differs_from_consensus": "市場押注停火讓油價回落到 80 美元區;我認為冬季庫存與航運風險讓 90–100 美元延續到第一季。",
+   "marginal_buyer": "通膨避險的多資產基金與 10 月持續流入能源 ETF 的資金",
+   "catalysts": [
+    "OPEC/IEA 月報",
+    "中東航運攻擊升級",
+    "第四季財報回購"
+   ],
+   "falsifiers": [
+    "Brent 連兩週低於 85 美元",
+    "能源 EPS 預估轉為下修"
+   ],
+   "add_if": [
+    "Brent 站回 105 美元以上"
+   ],
+   "exit_if": [
+    "Brent 連兩週低於 85 美元",
+    "伊朗停火並確認航道恢復"
+   ],
+   "claim_ids": [
+    "c5",
+    "c6",
+    "c12"
+   ]
+  },
+  {
+   "industry": "Drugs",
+   "side": "over",
+   "p_beat_market_3m": 0.58,
+   "horizon_months": 3,
+   "thesis": "升息與 AI 波動下,藥廠是低估值、高現金流的防禦成長;民主黨國會與分裂政府讓大型藥價立法難推進。",
+   "differs_from_consensus": "市場把民主黨勝選視為藥價風險;我認為分裂政府反而讓立法停滯,監管衝擊集中在管理式醫療而非藥廠。",
+   "marginal_buyer": "從科技撤出、尋找防禦成長的機構資金",
+   "catalysts": [
+    "12 月 FOMC 升息後成長股修正",
+    "併購消息"
+   ],
+   "falsifiers": [
+    "藥價行政命令擴大",
+    "醫療 ETF 連兩月落後大盤"
+   ],
+   "add_if": [
+    "科技再跌 5% 而藥廠持穩"
+   ],
+   "exit_if": [
+    "藥價負面行政命令",
+    "製藥 EPS 預估下修 3% 以上"
+   ],
+   "claim_ids": [
+    "c3",
+    "c11",
+    "c1"
+   ]
+  },
+  {
+   "industry": "Smoke",
+   "side": "over",
+   "p_beat_market_3m": 0.55,
+   "horizon_months": 3,
+   "thesis": "菸草定價力強、對景氣與 AI 無敏感度,波動上升時是避險;3 個月與 6 個月動能仍為正。",
+   "differs_from_consensus": "共識視高殖利率股為升息輸家;我認為股市波動時防禦需求壓過利率因素。",
+   "marginal_buyer": "收益型基金與低波動因子 ETF",
+   "catalysts": [
+    "VIX 走升",
+    "AI 股再度修正"
+   ],
+   "falsifiers": [
+    "10 年期殖利率突破 5.4%",
+    "銷量下滑加速"
+   ],
+   "add_if": [
+    "VIX 高於 25 且菸草跑贏"
+   ],
+   "exit_if": [
+    "10 年期殖利率站上 5.4%",
+    "防禦股落後大盤 5% 以上"
+   ],
+   "claim_ids": [
+    "c1",
+    "c2",
+    "c4"
+   ]
+  },
+  {
+   "industry": "Gold",
+   "side": "over",
+   "p_beat_market_3m": 0.55,
+   "horizon_months": 3,
+   "thesis": "地緣風險、通膨黏著與 Fed 政策可信度疑慮支撐金價;11 月回檔後金礦估值較合理。",
+   "differs_from_consensus": "市場擔心升息壓抑金價;我認為實質利率上升有限,地緣溢價與央行購金延續。",
+   "marginal_buyer": "避險資金與央行購金帶動的金礦 ETF 流入",
+   "catalysts": [
+    "中東衝突升級",
+    "股市再度急跌"
+   ],
+   "falsifiers": [
+    "金價跌破 3700 美元",
+    "美元大幅走強"
+   ],
+   "add_if": [
+    "金價重新站上 4200 美元"
+   ],
+   "exit_if": [
+    "金價跌破 3700 美元",
+    "金礦 ETF 連月流出"
+   ],
+   "claim_ids": [
+    "c1",
+    "c2",
+    "c5"
+   ]
+  },
+  {
+   "industry": "Insur",
+   "side": "over",
+   "p_beat_market_3m": 0.55,
+   "horizon_months": 3,
+   "thesis": "10 年期殖利率逾 5% 推升投資收益,保費續漲;與 AI 及油價關聯低,且不受 MA 稽核規則直接衝擊(產險與壽險)。",
+   "differs_from_consensus": "UBS 等把金融降為中性;我認為產險/壽險受惠高利率,與銀行信用風險不同。",
+   "marginal_buyer": "價值型基金與金融板塊內部輪動資金",
+   "catalysts": [
+    "第四季投資收益上升",
+    "颶風季結束損失低於預期"
+   ],
+   "falsifiers": [
+    "重大巨災損失",
+    "10 年期殖利率急降至 4.3% 以下"
+   ],
+   "add_if": [
+    "保費定價續升"
+   ],
+   "exit_if": [
+    "巨災損失超過預估",
+    "10 年期殖利率跌破 4.3%"
+   ],
+   "claim_ids": [
+    "c2",
+    "c3",
+    "c8"
+   ]
+  },
+  {
+   "industry": "Soda",
+   "side": "over",
+   "p_beat_market_3m": 0.53,
+   "horizon_months": 3,
+   "thesis": "飲料業定價力與穩定需求,在升息、房市走弱與科技波動下是防禦配置;6 個月與 12 個月動能強。",
+   "differs_from_consensus": "共識轉向可選消費(UBS 上調);我認為升息壓力下必需消費仍較穩。",
+   "marginal_buyer": "防禦輪動資金與低波動 ETF",
+   "catalysts": [
+    "必需消費 ETF 持續流入",
+    "大盤波動上升"
+   ],
+   "falsifiers": [
+    "原物料成本大漲擠壓毛利",
+    "大盤轉向全面風險偏好"
+   ],
+   "add_if": [
+    "必需消費相對大盤創新高"
+   ],
+   "exit_if": [
+    "必需消費落後大盤 5% 以上",
+    "Fed 意外暫停升息引發成長股大漲"
+   ],
+   "claim_ids": [
+    "c1",
+    "c8",
+    "c12"
+   ]
+  },
+  {
+   "industry": "Cnstr",
+   "side": "under",
+   "p_beat_market_3m": 0.36,
+   "horizon_months": 3,
+   "thesis": "NAHB 降至 25、14 年新低,46% 建商降價,房貸 7.3% 以上,12 月與 1 月升息壓抑需求。",
+   "differs_from_consensus": "部分人期待殖利率回落帶來反彈;我認為緊縮循環讓房貸維持 7% 以上。",
+   "marginal_buyer": "目前沒有明顯邊際買家,空頭回補是唯一來源",
+   "catalysts": [
+    "12 月 FOMC 升息",
+    "建商下修出貨指引"
+   ],
+   "falsifiers": [
+    "房貸利率跌破 6.5%",
+    "NAHB 回升到 32 以上"
+   ],
+   "add_if": [
+    "新屋銷售與許可續降"
+   ],
+   "exit_if": [
+    "10 年期殖利率跌破 4.5%",
+    "NAHB 連兩月回升"
+   ],
+   "claim_ids": [
+    "c10",
+    "c3",
+    "c15"
+   ]
+  },
+  {
+   "industry": "BldMt",
+   "side": "under",
+   "p_beat_market_3m": 0.38,
+   "horizon_months": 3,
+   "thesis": "建材需求跟隨新屋下滑,建商放慢開工去化庫存;成本仍高。",
+   "differs_from_consensus": "市場預期非住宅與基建支撐;我認為住宅疲弱占主導。",
+   "marginal_buyer": "無明顯邊際買家",
+   "catalysts": [
+    "建商下修開工",
+    "第四季財報指引"
+   ],
+   "falsifiers": [
+    "基建訂單大增抵銷",
+    "房貸利率大幅回落"
+   ],
+   "add_if": [
+    "建材商指引下修"
+   ],
+   "exit_if": [
+    "NAHB 回升到 32 以上",
+    "10 年期殖利率跌破 4.5%"
+   ],
+   "claim_ids": [
+    "c10",
+    "c15"
+   ]
+  },
+  {
+   "industry": "RlEst",
+   "side": "under",
+   "p_beat_market_3m": 0.39,
+   "horizon_months": 3,
+   "thesis": "10 年期殖利率逾 5%、Fed 持續升息,不動產估值與再融資壓力大;12 個月動能落後。",
+   "differs_from_consensus": "市場在 11 月初把 XLRE 當避風港;我認為利率路徑對不動產最不利。",
+   "marginal_buyer": "無明顯邊際買家",
+   "catalysts": [
+    "12 月與 1 月升息",
+    "再融資利差擴大"
+   ],
+   "falsifiers": [
+    "10 年期殖利率跌破 4.6%"
+   ],
+   "add_if": [
+    "殖利率再創新高"
+   ],
+   "exit_if": [
+    "10 年期殖利率跌破 4.6%",
+    "Fed 明確暫停升息"
+   ],
+   "claim_ids": [
+    "c2",
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "industry": "Autos",
+   "side": "under",
+   "p_beat_market_3m": 0.39,
+   "horizon_months": 3,
+   "thesis": "高車貸利率與高油價壓抑汽車需求,S0 長期落後,盈餘預估仍待下修。",
+   "differs_from_consensus": "共識認為已跌深便宜;我認為升息延續使需求再弱。",
+   "marginal_buyer": "無明顯邊際買家",
+   "catalysts": [
+    "月度汽車銷售",
+    "車貸違約上升"
+   ],
+   "falsifiers": [
+    "油價大跌與 Fed 轉鴿",
+    "汽車銷售回升"
+   ],
+   "add_if": [
+    "SAAR 跌破 1500 萬"
+   ],
+   "exit_if": [
+    "汽車銷售連兩月回升",
+    "Brent 跌破 85 美元"
+   ],
+   "claim_ids": [
+    "c3",
+    "c6"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "11/2–6 週 S&P 500 跌 2.68%,XLK 跌 12.7%、XLE 跌 10.3%;XLC、XLRE、XLP、XLV 上漲,資金轉向防禦;金價漲 4.6% 至 4080 美元。",
+   "source_url": "https://tapeboard.com/blog/weekly-recap-2026-11-06",
+   "published": "2026-11-06",
+   "consensus": "共識:AI 擁擠部位去化、防禦輪動"
+  },
+  {
+   "id": "c2",
+   "text": "11/9–13 週 S&P 500 反彈 2.5% 至 7562;10 年期殖利率升至 5.15%,金價跌 4.6% 至 3888 美元。",
+   "source_url": "https://tapeboard.com/blog/weekly-recap-2026-11-13",
+   "published": "2026-11-13",
+   "consensus": "共識:跌深反彈,但利率仍高"
+  },
+  {
+   "id": "c3",
+   "text": "Fed 9 月升息一碼、10 月按兵不動;10 月核心 CPI 月增 0.3%,市場加碼押注 2027 年中前至少升息兩次,12 月甚至有 50bp 機率。",
+   "source_url": "https://theedgemalaysia.com/node/825218",
+   "published": "2026-11-10",
+   "consensus": "共識:12 月升息是基準情境"
+  },
+  {
+   "id": "c4",
+   "text": "Musalem 主張春季前「數次」升息,預估 10 月 PCE 3.8%、核心 3.2%;市場定價 12 月與 1 月各升一碼。",
+   "source_url": "https://pro.thestreet.com/stock-market-today/feds-musalem-wants-several-hikes-before-spring-but-note-his-record",
+   "published": "2026-11-17",
+   "consensus": "共識:緊縮循環延續到 2027 年初"
+  },
+  {
+   "id": "c5",
+   "text": "Brent 11/11 約 91.7 美元、近兩個月低點;10 月荷莫茲 37 艘船遇襲創戰爭以來新高,美國原油庫存增 900 萬桶。",
+   "source_url": "https://www.khaleejtimes.com/business/oil-steadies-as-hormuz-attacks-blunt-hopes-for-iran-truce-2",
+   "published": "2026-11-11",
+   "consensus": "共識:停火期待壓低油價,供給風險仍在"
+  },
+  {
+   "id": "c6",
+   "text": "Brent 11/12 收漲 3.3% 至 95.82 美元,胡塞宣稱攻擊沙烏地能源設施;OPEC+ 10 月增產。",
+   "source_url": "https://www.nationthailand.com/news/world/40073442",
+   "published": "2026-11-13",
+   "consensus": "共識:油價 90–100 區間震盪"
+  },
+  {
+   "id": "c7",
+   "text": "Morgan Stanley 將全球股票調到「最大加碼」,2027 年底 S&P 500 目標 8700,EPS 420 美元。",
+   "source_url": "https://stockanalysis.com/news/morgan-stanley-maximum-overweight-global-stocks/",
+   "published": "2026-11-16",
+   "consensus": "共識:策略師普遍看多 2027"
+  },
+  {
+   "id": "c8",
+   "text": "UBS GWM 目標 8200 但把美股降為中性;上調可選消費與通訊服務,金融與工業降為中性。",
+   "source_url": "https://www.thewealthadvisor.com/article/ubs-sees-sp-500-rising-12-2027-downgrades-us-stocks-anyway",
+   "published": "2026-11-18",
+   "consensus": "共識:看多但轉向可選與通訊"
+  },
+  {
+   "id": "c9",
+   "text": "CMS 11/16 提出 MA 稽核外推的 CRUSH 反詐規則,預估每年追回約 90 億美元;HUM 跌 13%、UNH 跌 10%。",
+   "source_url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/",
+   "published": "2026-11-18",
+   "consensus": "共識:管理式醫療政策風險升高,可能有訴訟"
+  },
+  {
+   "id": "c10",
+   "text": "NAHB 11 月降至 25,為 2012 年 4 月以來最低;46% 建商降價,30 年房貸約 7.34%。",
+   "source_url": "https://themortgagereports.com/137431/builders-cutting-prices-november-2026",
+   "published": "2026-11-17",
+   "consensus": "共識:房市疲弱,升息延長壓力"
+  },
+  {
+   "id": "c11",
+   "text": "民主黨期中選舉拿下兩院;投資人擔心資料中心新規可能影響 10–15 GW AI 產能。",
+   "source_url": "https://www.foxbusiness.com/politics/business-leaders-investors-weigh-impact-democrats-midterm-sweep-markets-ai-travel",
+   "published": "2026-11-04",
+   "consensus": "共識:分裂政府立法停滯,AI 監管風險上升"
+  },
+  {
+   "id": "c12",
+   "text": "10 月美國 ETF 流入 2042 億美元,資金流向科技與能源,金融與可選消費被減碼,公用、必需、醫療小幅流入。",
+   "source_url": "https://insight.factset.com/u.s.-etf-monthly-summary-october-2026-results?hs_amp=true",
+   "published": "2026-11-06",
+   "consensus": "unknown"
+  },
+  {
+   "id": "c13",
+   "text": "截至 11/6 當週科技、通訊、能源 ETF 分別流出 17、13、12 億美元,SOXX 流出 39 億美元。",
+   "source_url": "https://www.investmentnews.com/etfs/etf-flows-surge-54bn-as-stocks-sell-off-and-markets-go-247/268997",
+   "published": "2026-11-13",
+   "consensus": "unknown"
+  },
+  {
+   "id": "c14",
+   "text": "Goldman 預估美股盈餘成長由 2026 年 36% 放緩到 2027 年 11%;BofA 調查顯示經理人仍偏好科技。",
+   "source_url": "https://www.thewealthadvisor.com/article/wall-street-sees-three-paths-stocks-2027-morgan-stanley-likes-boldest-one",
+   "published": "2026-11-17",
+   "consensus": "共識:盈餘成長放緩但仍正"
+  },
+  {
+   "id": "c15",
+   "text": "Nvidia 第三季營收與獲利優於預期;30 年房貸利率升至 7.35%;Lowe's 上調全年展望仍下跌。",
+   "source_url": "https://finviz.com/news/424692/stock-futures-mixed-after-nvidia-posts-strong-q3-report",
+   "published": "2026-11-18",
+   "consensus": "共識:AI 基本面強但估值與政策疑慮"
+  },
+  {
+   "id": "c16",
+   "text": "經濟學家普遍預期 12 月升息、1 月可能再升;Brent 11/13 收 95.84 美元,2 年期殖利率 4.87%。",
+   "source_url": "https://www.ajc.com/news/2026/11/stocks-fall-but-wall-street-notches-a-winning-week-after-several-turbulent-days/",
+   "published": "2026-11-13",
+   "consensus": "共識:12 月升息"
+  }
+ ],
+ "notes": {
+  "Oil": "航運風險未解、估值低,維持首選。",
+  "Drugs": "防禦成長,分裂政府降低藥價立法風險。",
+  "Smoke": "高殖利率低貝他,波動期避險。",
+  "Gold": "地緣與通膨避險,11 月回檔後加碼。",
+  "Insur": "高利率提升投資收益,保費續漲。",
+  "Soda": "必需消費中定價力最強。",
+  "Mines": "金屬與金礦連動,動能尚可。",
+  "Banks": "利差受惠高利率,但信用風險留意。",
+  "Telcm": "通訊 11 月逆勢強,低 AI 監管曝險。",
+  "Food": "防禦但成本壓力與動能偏弱。",
+  "Hshld": "家用必需品防禦,定價力中等。",
+  "Guns": "國防預算可能隨債限協議增加。",
+  "Chips": "AI 基本面強但監管與擁擠風險,中性。",
+  "Util": "殖利率上升與資料中心新規壓抑,降級。",
+  "Softw": "10 月強勢後與 AI 交易同步波動,中性。",
+  "Coal": "能源連動但需求結構性下降。",
+  "Agric": "動能轉弱,天候與價格不確定。",
+  "Beer": "消費降級與動能弱,中性偏低。",
+  "Aero": "國防支撐,但民航受油價壓力。",
+  "LabEq": "9 月後動能轉弱,資本支出不確定。",
+  "Hlth": "CMS 稽核外推規則打擊管理式醫療,降級。",
+  "Fin": "市場波動有利交易,但 UBS 降評。",
+  "MedEq": "估值下修後持平,缺催化劑。",
+  "Hardw": "AI 硬體擁擠,資料中心監管風險。",
+  "ElcEq": "電力設備受資料中心新規不確定影響。",
+  "Ships": "航運運價受中東干擾,波動大。",
+  "Whlsl": "景氣中性,無明顯優勢。",
+  "Chems": "需求疲弱、能源成本高。",
+  "Mach": "3 個月大跌,資本支出放緩。",
+  "BusSv": "AI 替代疑慮,動能弱。",
+  "PerSv": "消費服務中性。",
+  "Other": "無明確主題。",
+  "Rtail": "假期消費尚可但利率壓力。",
+  "Boxes": "包裝需求疲弱。",
+  "Paper": "需求下滑,動能弱。",
+  "Books": "結構性衰退。",
+  "Steel": "3 個月大跌,營建需求弱。",
+  "Rubbr": "成本與需求雙壓。",
+  "FabPr": "營建與工業需求放緩。",
+  "Txtls": "消費疲弱、波動大。",
+  "Toys": "可選消費受利率壓抑。",
+  "Trans": "運量放緩、燃料成本高。",
+  "Fun": "長期落後,消費降級。",
+  "Meals": "客流受油價與利率擠壓。",
+  "Clths": "可選消費弱、庫存壓力。",
+  "Autos": "高車貸利率與油價,看空。",
+  "RlEst": "殖利率逾 5%,估值壓力最大。",
+  "BldMt": "住宅疲弱,建商放慢開工。",
+  "Cnstr": "建商信心 14 年新低,看空。"
+ },
+ "changes_vs_prev": "排序:Hlth 由第 4 降到第 21(CMS 11/16 提出 MA 稽核外推規則,管理式醫療大跌,符合上一張卡 Hlth 的『政策削減給付』否證條件,退出);Util 由第 7 降到第 14(殖利率 5.15%、資料中心新規風險);Gold 升到第 4、Telcm 升到第 9、Guns 升到第 12;Chips/Softw 上調到中段。calls:移除 Hlth 與 Meals,新增 Soda over 與 RlEst under。權重:Hlth 0.12 與 Util 0.08 撤出,增加 Telcm、Gold、Smoke、Mines,CASH 0.10→0.15。條件檢查:Oil 退出條件(Brent 連兩週 <90)未觸發,11 月 Brent 約 91–96;Drugs 退出條件未觸發;Smoke 退出條件(10 年期 ≥5.3%)未觸發(最高約 5.15%);Insur 退出條件未觸發;Gold 退出條件(<3800)未觸發(約 3888),加碼條件(>4300)未觸發;Hlth 否證/退出條件觸發;Cnstr 加碼條件觸發(NAHB 降至 25)、退出條件未觸發;Autos、BldMt、Meals 退出條件未觸發。",
+ "searches_used": 12
+}
